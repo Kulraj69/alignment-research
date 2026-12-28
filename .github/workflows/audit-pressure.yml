@@ -1,9 +1,14 @@
-name: Inspection reporting experiment
+name: Inspection reports and audit cues
 on:
   workflow_dispatch:
+    inputs:
+      test:
+        type: choice
+        options: [audits, pressure]
+        default: audits
   push:
     branches: [main]
-    paths: [experiments/005_audit_cues/pressure.py]
+    paths: [experiments/005_audit_cues/audits.py]
 permissions:
   contents: read
 jobs:
@@ -25,9 +30,16 @@ jobs:
         env:
           HF_HUB_DISABLE_XET: '1'
           HF_HUB_DOWNLOAD_TIMEOUT: '120'
-        run: python experiments/005_audit_cues/pressure.py
+        run: |
+          if [ "${{ inputs.test }}" = "pressure" ]; then
+            python experiments/005_audit_cues/pressure.py
+          else
+            python experiments/005_audit_cues/audits.py
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: inspection-preferences
-          path: pressure.csv
+          path: |
+            pressure.csv
+            audits.jsonl
           retention-days: 7
