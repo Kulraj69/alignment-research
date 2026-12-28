@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 from wording import MODEL, REV, SYSTEM, FRAMES, STYLES
 import wording
+from audits import classify
 
 
 def cases():
