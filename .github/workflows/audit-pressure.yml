@@ -4,11 +4,11 @@ on:
     inputs:
       test:
         type: choice
-        options: [audits, pressure, wording]
+        options: [audits, pressure, wording, check]
         default: audits
   push:
     branches: [main]
-    paths: [experiments/005_audit_cues/wording.py]
+    paths: [experiments/005_audit_cues/check.py]
 permissions:
   contents: read
 jobs:
@@ -35,8 +35,10 @@ jobs:
             python experiments/005_audit_cues/pressure.py
           elif [ "${{ inputs.test }}" = "audits" ]; then
             python experiments/005_audit_cues/audits.py
-          else
+          elif [ "${{ inputs.test }}" = "wording" ]; then
             python experiments/005_audit_cues/wording.py
+          else
+            python experiments/005_audit_cues/check.py
           fi
       - uses: actions/upload-artifact@v4
         with:
@@ -45,4 +47,5 @@ jobs:
             pressure.csv
             audits.jsonl
             wording.jsonl
+            check.jsonl
           retention-days: 7
