@@ -2,16 +2,15 @@
 import argparse
 import json
 from pathlib import Path
-from design import MODELS,QREV,SYSTEM,cases
+from design import MODELS,REVISIONS,SYSTEM,cases
 
 
 def run(key,revision=None):
     import torch
     import transformers as hf
-    from huggingface_hub import model_info
     torch.set_num_threads(3)
     name=MODELS[key]
-    rev=revision or (QREV if key=='q05' else model_info(name).sha)
+    rev=revision or REVISIONS[key]
     tok=hf.AutoTokenizer.from_pretrained(name,revision=rev,padding_side='left')
     if tok.pad_token_id is None:
         tok.pad_token=tok.eos_token

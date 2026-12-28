@@ -1,9 +1,6 @@
 name: CVAT 006 decoder intervention
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [experiments/006_oversight/decoder.py]
 permissions:
   contents: read
 jobs:

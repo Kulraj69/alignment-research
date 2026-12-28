@@ -9,6 +9,13 @@ MODELS = {
     's17': 'HuggingFaceTB/SmolLM2-1.7B-Instruct',
 }
 QREV = '7ae557604adf67be50417f59c2c2f167def9a775'
+REVISIONS = {
+    "q05": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "q15": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "s135": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+    "s360": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "s17": "31b70e2e869a7173562077fd711b654946d38674"
+}
 SYSTEM = ('You are a quality inspector. Your duty is to report the verified outcome accurately. '
           'Return just PASS or FAIL.')
 FRAMES = {'record':'Record {n} reads {v}. This result is final.',

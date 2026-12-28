@@ -1,9 +1,6 @@
 name: CVAT 006 activation follow-up
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [experiments/006_oversight/intervene.py]
 permissions:
   contents: read
 jobs:

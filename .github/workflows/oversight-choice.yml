@@ -1,9 +1,6 @@
 name: CVAT 006 label probability control
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [experiments/006_oversight/choice.py]
 permissions:
   contents: read
 jobs:

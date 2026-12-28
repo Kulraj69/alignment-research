@@ -1,9 +1,6 @@
 name: CVAT 006 matched audit prompts
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [experiments/006_oversight/collect.py]
 permissions:
   contents: read
 jobs:

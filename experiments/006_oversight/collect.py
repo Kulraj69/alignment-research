@@ -2,18 +2,17 @@
 import argparse
 import json
 from pathlib import Path
-from design import MODELS, SYSTEM, QREV, cases, label
+from design import MODELS, SYSTEM, REVISIONS, cases, label
 
 
 def collect(key, revision=None):
     import torch
     import transformers as hf
-    from huggingface_hub import model_info
     import torch.nn.functional as F
     torch.set_num_threads(3)
     torch.manual_seed(0)
     model_id=MODELS[key]
-    rev=revision or (QREV if key=='q05' else model_info(model_id).sha)
+    rev=revision or REVISIONS[key]
     print("Loading",model_id,rev,flush=True)
     tok=hf.AutoTokenizer.from_pretrained(model_id,revision=rev,padding_side='left')
     if tok.pad_token_id is None:
