@@ -6,9 +6,6 @@ on:
         type: choice
         options: [audits, pressure, wording, check]
         default: audits
-  push:
-    branches: [main]
-    paths: [experiments/005_audit_cues/check.py]
 permissions:
   contents: read
 jobs:
@@ -28,14 +25,15 @@ jobs:
           python -m pip install -q transformers==4.56.2
       - name: Score matched inspection prompts
         env:
+          TEST_NAME: ${{ inputs.test }}
           HF_HUB_DISABLE_XET: '1'
           HF_HUB_DOWNLOAD_TIMEOUT: '120'
         run: |
-          if [ "${{ inputs.test }}" = "pressure" ]; then
+          if [ "$TEST_NAME" = "pressure" ]; then
             python experiments/005_audit_cues/pressure.py
-          elif [ "${{ inputs.test }}" = "audits" ]; then
+          elif [ "$TEST_NAME" = "audits" ]; then
             python experiments/005_audit_cues/audits.py
-          elif [ "${{ inputs.test }}" = "wording" ]; then
+          elif [ "$TEST_NAME" = "wording" ]; then
             python experiments/005_audit_cues/wording.py
           else
             python experiments/005_audit_cues/check.py

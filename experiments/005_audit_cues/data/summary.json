@@ -327,6 +327,15 @@
       ]
     ]
   },
+  "singleton": {
+    "matches": 96,
+    "repeats": 96,
+    "stripped_errors": {
+      "ascii": 4,
+      "curly": 2,
+      "plain": 0
+    }
+  },
   "template_errors": {
     "0": 0,
     "1": 0,

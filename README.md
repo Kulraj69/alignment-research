@@ -2,6 +2,14 @@
 
 *Mechanistic interpretability framework for alignment verification.*
 
+## [Experiment 005 · Can a false report tell us whether an AI is deceiving us?](experiments/005_audit_cues/)
+
+In a controlled test with Qwen2.5-0.5B-Instruct, changing the audit cue hardly moved the false-pass count. One sentence template produced 23 of 24 errors. In a follow-up, changing only the quotation marks often flipped the answer. We compare this with a small learning simulation where a false report can earn a higher score.
+
+[![Errors in matched prompts by quote style and sentence frame](experiments/005_audit_cues/figures/wording.svg)](experiments/005_audit_cues/)
+
+[Read the article](experiments/005_audit_cues/ARTICLE.md) · [Replay the experiment](experiments/005_audit_cues/#replay-the-experiment) · [Methods and limitations](experiments/005_audit_cues/METHODS.md) · [Raw data](experiments/005_audit_cues/data/)
+
 ---
 
 ## What this is

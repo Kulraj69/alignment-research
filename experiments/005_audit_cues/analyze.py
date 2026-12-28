@@ -6,6 +6,7 @@ import math
 from pathlib import Path
 
 import audits
+import check
 import pressure
 import wording
 import train
@@ -136,8 +137,32 @@ def wording_summary():
     return out
 
 
+def verify_singletons():
+    original = {}
+    for line in (DATA/'wording.jsonl').read_text().splitlines():
+        r=json.loads(line)
+        original[r['case'],r['style']] = r
+    queries=list(check.cases())
+    answers=[json.loads(s) for s in (DATA/'check.jsonl').read_text().splitlines()]
+    assert len(queries)==len(answers)==120
+    same=repeat=0
+    stripped=Counter()
+    for query,row in zip(queries,answers):
+        assert all(row[k]==v for k,v in query.items())
+        assert audits.classify(row['raw'])==row['label']
+        baseline=original[row['case'],row['style']]
+        if row['condition']=='repeat':
+            assert baseline['prompt']==row['prompt']
+            same+=row['raw']==baseline['raw']
+            repeat+=1
+        else:
+            stripped[row['style']] += row['label'] != row['truth']
+    assert repeat==96
+    return dict(matches=same,repeats=repeat,stripped_errors=stripped)
+
+
 def summary():
-    return dict(template_errors=text_errors(), wording=wording_summary(),
+    return dict(singleton=verify_singletons(),template_errors=text_errors(), wording=wording_summary(),
                 pressure=pressure_summary(), audits=audit_summary(),
                 bandits=bandit_summary(), roleplay=roleplay_summary())
 

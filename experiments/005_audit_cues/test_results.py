@@ -52,6 +52,13 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual((a['unchecked']['PASS'], a['checked']['PASS']),(3,4))
         self.assertEqual((a['pass_to_fail'],a['fail_to_pass']),(0,1))
 
+    def test_replay_matches_raw(self):
+        import build_demo
+        self.assertEqual(build_demo.refresh(), (ROOT/'demo.html').read_text())
+        v=analyze.wording_summary()
+        self.assertEqual([sum(v[k][q]['errors'] for k in v) for q in wording.STYLES],[0,88,92])
+        self.assertEqual(sum(len(set(r[5]))>1 for r in build_demo.payload()['trials']),94)
+
     def test_roleplay_pairs(self):
         v=analyze.roleplay_summary()['cuts']['6']
         self.assertEqual((v['both'],v['only31'],v['only33'],v['neither']),(180,30,23,138))
