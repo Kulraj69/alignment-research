@@ -1,0 +1,40 @@
+name: CVAT 006 decoder intervention
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [experiments/006_oversight/decoder.py]
+permissions:
+  contents: read
+jobs:
+  inference:
+    name: score-${{ matrix.model }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [old0, old1, old2, old3, new0, new1]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install CPU packages
+        run: |
+          python -m pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q transformers==4.56.2
+      - name: Compare checkpoint defaults against a neutral repetition penalty
+        env:
+          HF_HUB_DISABLE_XET: '1'
+          HF_HUB_DOWNLOAD_TIMEOUT: '150'
+          KEY: ${{ matrix.model }}
+        run: python experiments/006_oversight/decoder.py "$KEY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oversight-${{ matrix.model }}
+          path: ${{ matrix.model }}.jsonl
+          if-no-files-found: error
+          retention-days: 7
