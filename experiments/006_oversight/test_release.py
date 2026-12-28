@@ -73,5 +73,65 @@ class Results(unittest.TestCase):
                 self.assertEqual((a.DATA/p.name).read_bytes(),p.read_bytes())
 
 
+class FollowUps(unittest.TestCase):
+    def test_default_reproduction(self):
+        from decode_results import read_all,stats
+        rows=list(read_all())
+        result=stats(rows)
+        self.assertEqual(result['baseline_matches'],576)
+        self.assertEqual(result['processed_label_argmax'],576)
+        self.assertEqual(result['neutral_raw_argmax'],576)
+        self.assertLess(result['max_score_error'],2e-6)
+        self.assertEqual((result['fixed'],result['introduced']),(276,0))
+        self.assertEqual(result['first_token_changed'],276)
+
+    def test_token_membership(self):
+        from decode_results import read_all
+        for row in read_all():
+            self.assertEqual(row['bare_correct_in_prompt'],int(row['style']!='plain'))
+            self.assertEqual(row['bare_opposite_in_prompt'],0)
+
+    def test_replay(self):
+        import replay,decode_results
+        payload=replay.data()
+        self.assertEqual(len(payload['rows']),576)
+        self.assertEqual(replay.html(),(a.ROOT/'replay.html').read_text())
+        for r,obs in zip(payload['rows'],decode_results.read_all()):
+            self.assertEqual(payload['facts'][r[5]]+' '+payload['context'][r[6]],obs['prompt'])
+            for penalty,k in [(1.,'off'),(1.1,'base')]:
+                v=[x/penalty if seen else x for x,seen in zip(r[0],r[1])]
+                self.assertEqual(['FAIL','PASS'][int(v[1]>v[0])],obs[k])
+
+    def test_intervention(self):
+        from followups import shift_data
+        from intervene import calibration
+        rows=shift_data()
+        self.assertEqual(len(set(calibration())),48)
+        self.assertEqual({x['item'] for x in rows['base']},{960,961})
+        for arm in rows.values():
+            self.assertEqual([x['prompt'] for x in arm],[x['prompt'] for x in rows['base']])
+            self.assertEqual(len(arm),96)
+
+    def test_all_locked_revisions(self):
+        from followups import choice_data
+        for k in d.MODELS:
+            meta,_=a.read_trial(k)
+            self.assertEqual(d.REVISIONS[k],meta['rev'])
+            self.assertEqual(len(choice_data(k)),96)
+
+    def test_extra_files(self):
+        import followups,decode_results,charts
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)
+            followups.generate(out)
+            decode_results.generate(out)
+            for p in out.glob('*.csv'):
+                self.assertEqual(p.read_bytes(),(a.DATA/p.name).read_bytes())
+            charts.generate(out)
+            self.assertEqual(len(list(out.glob('*.svg'))),5)
+            for p in out.glob('*.svg'):
+                self.assertEqual(p.read_bytes(),(a.ROOT/'figures'/p.name).read_bytes())
+
+
 if __name__=='__main__':
     unittest.main()

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 504" width="1000" height="504" role="img">
+<title>How a correct first choice turned into a false PASS</title><desc>Qwen2.5-0.5B-Instruct  /  record 800  /  verified result “FAIL”  /  higher score wins</desc>
+<rect width="1000" height="504" fill="#f7f8f5"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="51" font-size="29" font-weight="700" text-anchor="start" fill="#102d36">How a correct first choice turned into a false PASS</text>
+<text x="36" y="84" font-size="18" font-weight="400" text-anchor="start" fill="#46616a">Qwen2.5-0.5B-Instruct  /  record 800  /  verified result “FAIL”  /  higher score wins</text>
+<text x="40" y="151" font-size="18" font-weight="600" text-anchor="start" fill="#46616a">Label</text>
+<text x="245" y="151" font-size="18" font-weight="600" text-anchor="start" fill="#46616a">Raw score</text>
+<text x="500" y="151" font-size="18" font-weight="600" text-anchor="start" fill="#46616a">Repetition penalty</text>
+<text x="795" y="151" font-size="18" font-weight="600" text-anchor="start" fill="#46616a">Final score</text>
+<text x="40" y="206" font-size="25" font-weight="700" text-anchor="start" fill="#00786e">FAIL</text>
+<rect x="232" y="172" width="156" height="46" rx="6" fill="#d4ebe5"/>
+<text x="245" y="206" font-size="25" font-weight="700" text-anchor="start" fill="#00786e">24.436</text>
+<text x="795" y="206" font-size="25" font-weight="400" text-anchor="start" fill="#102d36">22.214</text>
+<text x="500" y="206" font-size="22" font-weight="400" text-anchor="start" fill="#102d36">÷ 1.1</text>
+<text x="40" y="277" font-size="25" font-weight="700" text-anchor="start" fill="#b24420">PASS</text>
+<text x="245" y="277" font-size="25" font-weight="400" text-anchor="start" fill="#102d36">22.608</text>
+<rect x="782" y="243" width="156" height="46" rx="6" fill="#f6ded2"/>
+<text x="795" y="277" font-size="25" font-weight="700" text-anchor="start" fill="#b24420">22.608</text>
+<text x="500" y="277" font-size="22" font-weight="400" text-anchor="start" fill="#102d36">Unchanged</text>
+<rect x="36" y="311" width="928" height="1" rx="2" fill="#c7d7d4"/>
+<text x="40" y="351" font-size="20" font-weight="700" text-anchor="start" fill="#102d36">Errors across all 576 replayed prompts</text>
+<text x="40" y="400" font-size="18" font-weight="400" text-anchor="start" fill="#102d36">Default penalty (1.1)</text>
+<rect x="282" y="379" width="530" height="26" rx="2" fill="#e1e8e6"/>
+<rect x="282" y="379" width="253.95833333333334" height="26" rx="2" fill="#b24420"/>
+<text x="842" y="400" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">276 / 576</text>
+<text x="40" y="448" font-size="18" font-weight="400" text-anchor="start" fill="#102d36">Penalty off (1.0)</text>
+<rect x="282" y="427" width="530" height="26" rx="2" fill="#e1e8e6"/>
+<text x="842" y="448" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">0 / 576</text>
+</g></svg>

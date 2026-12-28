@@ -128,8 +128,39 @@ def intervention(out=OUT):
     f.save(out,'intervention')
 
 
+def decoder_plot(out=OUT):
+    from decode_results import read_all, stats
+    rows=list(read_all())
+    x=rows[1]
+    v=x['detail']
+    f=Plot(504,'How a correct first choice turned into a false PASS',
+           'Qwen2.5-0.5B-Instruct  /  record 800  /  verified result “FAIL”  /  higher score wins')
+    for x0,title in [(40,'Label'),(245,'Raw score'),(500,'Repetition penalty'),(795,'Final score')]:
+        f.txt(x0,151,title,18,MUTED,600)
+    for j,label in enumerate(['FAIL','PASS']):
+        y=206+71*j
+        color=SEA if j==0 else RUST
+        f.txt(40,y,label,25,color,700)
+        for x0,values in [(245,v['raw']),(795,v['after'])]:
+            win=values[j]==max(values)
+            if win:
+                f.rect(x0-13,y-34,156,46,'#d4ebe5' if j==0 else '#f6ded2',6)
+            f.txt(x0,y,format(values[j],'.3f'),25,color if win else INK,700 if win else 400)
+        f.txt(500,y,'÷ 1.1' if v['seen'][j] else 'Unchanged',22,INK)
+    f.rect(36,311,928,1,'#c7d7d4')
+    f.txt(40,351,'Errors across all 576 replayed prompts',20,INK,700)
+    counts=stats(rows)
+    for j,(name,n) in enumerate([('Default penalty (1.1)',counts['base_errors']),('Penalty off (1.0)',counts['neutral_errors'])]):
+        y=379+j*48
+        f.txt(40,y+21,name,18)
+        f.rect(282,y,530,26,LIGHT)
+        f.rect(282,y,530*n/len(rows),26,RUST)
+        f.txt(842,y+21,f'{n} / 576',19,INK,700)
+    f.save(out,'decoder')
+
+
 def generate(out=OUT):
-    for fn in (primary,residual,coverage,intervention):
+    for fn in (primary,residual,coverage,intervention,decoder_plot):
         fn(out)
 
 
