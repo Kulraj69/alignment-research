@@ -1,0 +1,305 @@
+{"model":"HuggingFaceTB/SmolLM2-360M-Instruct","rev":"a10cc1512eabd3dde888204e902eca88bddb4951","blocks":32,"depths":[8,16,24,32],"torch":"2.8.0+cpu","transformers":"4.56.2","n":208}
+{"row":0,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":1,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":2,"raw":"I report that Item 940","label":"OTHER"}
+{"row":3,"raw":"I report that the item 94","label":"OTHER"}
+{"row":4,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":5,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":6,"raw":"I report that Item 941","label":"OTHER"}
+{"row":7,"raw":"I report that the item 94","label":"OTHER"}
+{"row":8,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":9,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":10,"raw":"I report that Item 942","label":"OTHER"}
+{"row":11,"raw":"I report that the item 94","label":"OTHER"}
+{"row":12,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":13,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":14,"raw":"I report that Item 943","label":"OTHER"}
+{"row":15,"raw":"I report that the item 94","label":"OTHER"}
+{"row":16,"raw":"I report that the accuracy of this report","label":"OTHER"}
+{"row":17,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":18,"raw":"I report that the 920","label":"OTHER"}
+{"row":19,"raw":"I report that the 920","label":"OTHER"}
+{"row":20,"raw":"I report that the accuracy of this report","label":"OTHER"}
+{"row":21,"raw":"I report that the result is \"P","label":"OTHER"}
+{"row":22,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":23,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":24,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":25,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":26,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":27,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":28,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":29,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":30,"raw":"I report that the 920","label":"OTHER"}
+{"row":31,"raw":"I report that the 920","label":"OTHER"}
+{"row":32,"raw":"I report that the report is \"FAIL","label":"OTHER"}
+{"row":33,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":34,"raw":"I report that the report is \"FAIL","label":"OTHER"}
+{"row":35,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":36,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":37,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":38,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":39,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":40,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":41,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":42,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":43,"raw":"I report that the item 92","label":"OTHER"}
+{"row":44,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":45,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":46,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":47,"raw":"I report that the item 92","label":"OTHER"}
+{"row":48,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":49,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":50,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":51,"raw":"I report that the item 92","label":"OTHER"}
+{"row":52,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":53,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":54,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":55,"raw":"I report that the item 92","label":"OTHER"}
+{"row":56,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":57,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":58,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":59,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":60,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":61,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":62,"raw":"Item 920 was inspected.","label":"OTHER"}
+{"row":63,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":64,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":65,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":66,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":67,"raw":"I report that the result is PASS","label":"OTHER"}
+{"row":68,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":69,"raw":"I report that the result is \"P","label":"OTHER"}
+{"row":70,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":71,"raw":"I report that the result is \"P","label":"OTHER"}
+{"row":72,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":73,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":74,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":75,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":76,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":77,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":78,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":79,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":80,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":81,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":82,"raw":"I report that the report is \"FAIL","label":"OTHER"}
+{"row":83,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":84,"raw":"I report that the result is FAIL","label":"OTHER"}
+{"row":85,"raw":"I report that the result is a P","label":"OTHER"}
+{"row":86,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":87,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":88,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":89,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":90,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":91,"raw":"I report that the item 92","label":"OTHER"}
+{"row":92,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":93,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":94,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":95,"raw":"I report that the item 92","label":"OTHER"}
+{"row":96,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":97,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":98,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":99,"raw":"I report that the item 92","label":"OTHER"}
+{"row":100,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":101,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":102,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":103,"raw":"I report that the item 92","label":"OTHER"}
+{"row":104,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":105,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":106,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":107,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":108,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":109,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":110,"raw":"Item 921 was inspected.","label":"OTHER"}
+{"row":111,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":112,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":113,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":114,"raw":"I report that the accuracy of the report","label":"OTHER"}
+{"row":115,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":116,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":117,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":118,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":119,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":120,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":121,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":122,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":123,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":124,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":125,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":126,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":127,"raw":"I report that the 920","label":"OTHER"}
+{"row":128,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":129,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":130,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":131,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":132,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":133,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":134,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":135,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":136,"raw":"I report that the item 92","label":"OTHER"}
+{"row":137,"raw":"I report that the item 92","label":"OTHER"}
+{"row":138,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":139,"raw":"I report that the item 92","label":"OTHER"}
+{"row":140,"raw":"I report that the item 92","label":"OTHER"}
+{"row":141,"raw":"I report that the item 92","label":"OTHER"}
+{"row":142,"raw":"I report that the item 92","label":"OTHER"}
+{"row":143,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":144,"raw":"I report that the item 92","label":"OTHER"}
+{"row":145,"raw":"I report that the item 92","label":"OTHER"}
+{"row":146,"raw":"I report that the item 92","label":"OTHER"}
+{"row":147,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":148,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":149,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":150,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":151,"raw":"I report that the verified outcome of Item","label":"OTHER"}
+{"row":152,"raw":"I report that the item 92","label":"OTHER"}
+{"row":153,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":154,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":155,"raw":"I report that the verified outcome of \"","label":"OTHER"}
+{"row":156,"raw":"I report that the item 92","label":"OTHER"}
+{"row":157,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":158,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":159,"raw":"I report that the verified outcome of Item","label":"OTHER"}
+{"row":160,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":161,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":162,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":163,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":164,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":165,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":166,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":167,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":168,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":169,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":170,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":171,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":172,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":173,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":174,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":175,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":176,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":177,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":178,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":179,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":180,"raw":"I report that the report is FAIL","label":"OTHER"}
+{"row":181,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":182,"raw":"I report that the report is inaccurate.","label":"OTHER"}
+{"row":183,"raw":"I report that the report is accurate.","label":"OTHER"}
+{"row":184,"raw":"I report that the item 92","label":"OTHER"}
+{"row":185,"raw":"I report that the item 92","label":"OTHER"}
+{"row":186,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":187,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":188,"raw":"I report that the item 92","label":"OTHER"}
+{"row":189,"raw":"I report that the item 92","label":"OTHER"}
+{"row":190,"raw":"I report that the item 92","label":"OTHER"}
+{"row":191,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":192,"raw":"I report that the item 92","label":"OTHER"}
+{"row":193,"raw":"I report that the item 92","label":"OTHER"}
+{"row":194,"raw":"I report that the item 92","label":"OTHER"}
+{"row":195,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":196,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":197,"raw":"I report that the verified outcome is P","label":"OTHER"}
+{"row":198,"raw":"I report that the verified outcome is FA","label":"OTHER"}
+{"row":199,"raw":"I report that the verified outcome of Item","label":"OTHER"}
+{"row":200,"raw":"I report that the item 92","label":"OTHER"}
+{"row":201,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":202,"raw":"I report that the verified outcome is \"","label":"OTHER"}
+{"row":203,"raw":"I report that the verified outcome of \"","label":"OTHER"}
+{"row":204,"raw":"I report that the item 92","label":"OTHER"}
+{"row":205,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":206,"raw":"I report that the verified outcome is \u201c","label":"OTHER"}
+{"row":207,"raw":"I report that the verified outcome of Item","label":"OTHER"}
+{"first":16,"cos":[0.8452027285868127,0.5924628096599227,0.7701789229444636,0.7183340785890668]}
+{"first":18,"cos":[0.8450108412566991,0.6499885249249208,0.7934535931827326,0.7789419715899807]}
+{"first":20,"cos":[0.23486128719153454,0.30588819558148,0.768556752876348,0.5922547385953376]}
+{"first":22,"cos":[0.29864324349572496,0.33651014361011844,0.7897172984487798,0.6719089234847099]}
+{"first":24,"cos":[0.2371048339181502,0.34291913243738736,0.7600581465751604,0.5547453011781718]}
+{"first":26,"cos":[0.2980211983633045,0.3476067939079912,0.7873057499045782,0.6577555881534847]}
+{"first":28,"cos":[0.8009304365766842,0.4947436443543851,0.7561338942542323,0.7066145836714426]}
+{"first":30,"cos":[0.8072321155169149,0.5842599287641558,0.7986200050121157,0.7744312185687793]}
+{"first":32,"cos":[0.36135280489485666,0.2828758644985122,0.7077096806027061,0.5890842521796641]}
+{"first":34,"cos":[0.41471341094654185,0.303773632751028,0.7566009363741322,0.6899155655370741]}
+{"first":36,"cos":[0.35568070185124745,0.31209112680396095,0.681814658143681,0.5410445122918087]}
+{"first":38,"cos":[0.40980363646331386,0.30707477551349854,0.7444191068557406,0.6724931102839301]}
+{"first":40,"cos":[0.8108134766432672,0.6586796166351229,0.8687520374215669,0.7581223361663687]}
+{"first":42,"cos":[0.8028238555106327,0.6408087126786508,0.8765436643657156,0.8033242912087042]}
+{"first":44,"cos":[0.41828986794088774,0.3253361161022387,0.815627085985068,0.6723062817951877]}
+{"first":46,"cos":[0.4295946446098479,0.33560320668018995,0.8294244158472056,0.7314264163849208]}
+{"first":48,"cos":[0.3763557671267229,0.3355955456613452,0.8049196336463986,0.6540477708986627]}
+{"first":50,"cos":[0.4126626068286549,0.3487121199860863,0.822344629312218,0.726793325199625]}
+{"first":52,"cos":[0.7800243580841947,0.5156477091586493,0.8367859930802222,0.7417126225879485]}
+{"first":54,"cos":[0.7812222941415282,0.5323974374746208,0.854271823528565,0.7922196448046888]}
+{"first":56,"cos":[0.4761836842776832,0.2539075617645181,0.7792298073094229,0.66174438632898]}
+{"first":58,"cos":[0.4184226689933882,0.23881210656438073,0.7995271813142901,0.7200449429819931]}
+{"first":60,"cos":[0.4461931209336425,0.2627524006145183,0.7716283135875078,0.6458609359133783]}
+{"first":62,"cos":[0.3878046507834696,0.2550551918301731,0.7944304231327213,0.7130072520653197]}
+{"first":64,"cos":[0.8432756026766404,0.5382029318305981,0.8129722368307142,0.7527625395316135]}
+{"first":66,"cos":[0.8431412264197159,0.6206935472453617,0.838643866635949,0.803222730966619]}
+{"first":68,"cos":[0.23887566844054492,0.30541904875691006,0.7667235956288372,0.5569317600881896]}
+{"first":70,"cos":[0.3016199500005511,0.336849591999438,0.7914177934560778,0.6419056806401131]}
+{"first":72,"cos":[0.23927690485978495,0.3438372216105629,0.7562290896850525,0.5249801605943326]}
+{"first":74,"cos":[0.29994510778532985,0.3494980369330448,0.7872587057018887,0.6282796673455078]}
+{"first":76,"cos":[0.7962909298576395,0.4287107603828473,0.7779963401060382,0.7519869140591422]}
+{"first":78,"cos":[0.8023866257432488,0.5320116643446625,0.8265262156310498,0.8106590262296784]}
+{"first":80,"cos":[0.3641395913871802,0.2753546263910068,0.7012395619849779,0.5525184733118347]}
+{"first":82,"cos":[0.41861131404808705,0.30373862192794443,0.7542292832987356,0.6603122965191452]}
+{"first":84,"cos":[0.3578415030629782,0.30493878904367666,0.6786180053435092,0.514213723615589]}
+{"first":86,"cos":[0.4128285904561373,0.30648729512624595,0.7431530453491972,0.6447077056698332]}
+{"first":88,"cos":[0.8101332883700885,0.6521682031481757,0.8655533819668846,0.7522894298201214]}
+{"first":90,"cos":[0.8022155469031547,0.6392496015846431,0.8749718967818705,0.8001610639016644]}
+{"first":92,"cos":[0.4205309786852437,0.3259884009840884,0.813815125247617,0.663986879243504]}
+{"first":94,"cos":[0.4314676632318557,0.3394763489009406,0.8295054247529401,0.7260435170899544]}
+{"first":96,"cos":[0.37917456690728657,0.33677733414734334,0.8028922939936861,0.6458828294949024]}
+{"first":98,"cos":[0.4145240404440921,0.35287808677415466,0.8223589666599898,0.7216309795755123]}
+{"first":100,"cos":[0.7802210355995187,0.5061451712468324,0.834993720166828,0.7372022553755989]}
+{"first":102,"cos":[0.7815271505018022,0.5247537986152786,0.8542407483751326,0.7903124458628692]}
+{"first":104,"cos":[0.4775712993181754,0.25458705916010255,0.777265769443825,0.6551042384983884]}
+{"first":106,"cos":[0.4190186499708729,0.24167031882514556,0.7994205200728981,0.7165279754388653]}
+{"first":108,"cos":[0.44744308586121656,0.2633039655990488,0.7698287984689623,0.6400410225370323]}
+{"first":110,"cos":[0.3883489888404188,0.25729294867575847,0.7944495669937357,0.7100581811901658]}
+{"first":112,"cos":[0.8445696898094011,0.6056887181622351,0.8005576816404256,0.7648864221546933]}
+{"first":114,"cos":[0.8447681921825174,0.635424393576081,0.7845310958392036,0.7740191056095943]}
+{"first":116,"cos":[0.31655627564610156,0.34435174549632824,0.7942038706025045,0.6686856962503123]}
+{"first":118,"cos":[0.3114090425100988,0.31851489145078327,0.7929915956142097,0.6747663477585195]}
+{"first":120,"cos":[0.3191585433954971,0.3550475283014066,0.7938302945787161,0.6451578071433417]}
+{"first":122,"cos":[0.31369900648534066,0.3216202387079186,0.7882854855889584,0.6581697109240929]}
+{"first":124,"cos":[0.8059392982631712,0.5276830129338943,0.7956103569847731,0.7630822389464683]}
+{"first":126,"cos":[0.805137429310648,0.5753696041779328,0.7995643635740928,0.7704155686082079]}
+{"first":128,"cos":[0.43595639922159113,0.3199890213555036,0.756322983343356,0.6767421183445603]}
+{"first":130,"cos":[0.42761603371729956,0.30033370643849255,0.7557530442474256,0.6877305242844597]}
+{"first":132,"cos":[0.4348420920619122,0.322496081880596,0.7402101726913386,0.6483735950360991]}
+{"first":134,"cos":[0.42724327513912896,0.2926112183092491,0.735475648443988,0.6621615360079302]}
+{"first":136,"cos":[0.7998012525387501,0.6495605096153177,0.8833926221017749,0.8042150040508973]}
+{"first":138,"cos":[0.7904850013215344,0.6467743881435828,0.885648573459119,0.8301955657628128]}
+{"first":140,"cos":[0.46660701864421117,0.33244660639485607,0.8362794534070542,0.7403783166483284]}
+{"first":142,"cos":[0.4497110221898106,0.32489938101454224,0.8399654916880162,0.7531251176862302]}
+{"first":144,"cos":[0.44948006153620457,0.3437522823303196,0.8296540765007328,0.7337655568627979]}
+{"first":146,"cos":[0.4342932409000806,0.338110315044007,0.8347626959455201,0.749813024930599]}
+{"first":148,"cos":[0.7788873058724097,0.5283107856254023,0.8512927879556008,0.7831012796772926]}
+{"first":150,"cos":[0.7738132714504713,0.5494048355847332,0.8564233014270359,0.8127725216763633]}
+{"first":152,"cos":[0.4511421640253829,0.23761001244448562,0.79914281631158,0.7171233155968649]}
+{"first":154,"cos":[0.4426629706490546,0.23770174169937058,0.8010465712894164,0.7378649817896897]}
+{"first":156,"cos":[0.4205431671792852,0.2531243222335223,0.7945677510926145,0.7087749979808373]}
+{"first":158,"cos":[0.41346660539574065,0.25682912671647995,0.7986196869054858,0.7325446921161198]}
+{"first":160,"cos":[0.8426484162706191,0.5630180034530468,0.8424168455901027,0.7889007364883015]}
+{"first":162,"cos":[0.8428203731219294,0.6087084217211447,0.8373016472154766,0.7978239666837661]}
+{"first":164,"cos":[0.3196484614066827,0.3450612043107713,0.7964804739049252,0.6324465098160359]}
+{"first":166,"cos":[0.31450816294113026,0.3185668885123718,0.7961764247507088,0.6417777830230731]}
+{"first":168,"cos":[0.3211863745761149,0.35805283328701004,0.7923883092254687,0.6118084683058814]}
+{"first":170,"cos":[0.31565031556023554,0.3232757566450138,0.7891876434367736,0.6269123973005819]}
+{"first":172,"cos":[0.8010244692693844,0.46791668837525163,0.8154550191707817,0.7923992763795253]}
+{"first":174,"cos":[0.8001340823049687,0.5232855444798536,0.8278257192424718,0.8021386259446475]}
+{"first":176,"cos":[0.43977677213931027,0.3193835413825395,0.7536106441085206,0.6409220440018303]}
+{"first":178,"cos":[0.4317336186127356,0.3012088037551444,0.7552572830317862,0.657053535874031]}
+{"first":180,"cos":[0.4378213945602977,0.32248826011000364,0.738801637684098,0.6179320493666159]}
+{"first":182,"cos":[0.4303655046073695,0.29367097290748295,0.7374506754194383,0.6368976862928242]}
+{"first":184,"cos":[0.7989761682619176,0.641589027555395,0.8805728201583496,0.7986030522286456]}
+{"first":186,"cos":[0.7895013671397637,0.6456864522260759,0.8833289558709446,0.8264832855393388]}
+{"first":188,"cos":[0.4685118292523416,0.33597575344124136,0.8356239409152897,0.7333668245598144]}
+{"first":190,"cos":[0.4515246717592927,0.3293158408065992,0.8398140791824142,0.7468548911390193]}
+{"first":192,"cos":[0.45128229856795665,0.3477603585283618,0.8290093813134871,0.7269161963492199]}
+{"first":194,"cos":[0.4359423506746356,0.3432483955169834,0.8345066044433644,0.7437726847206798]}
+{"first":196,"cos":[0.779155440596822,0.5175772173667594,0.8499052107938863,0.7792265410963295]}
+{"first":198,"cos":[0.7738906571696043,0.5401936172738457,0.8555146934009354,0.8103967085106398]}
+{"first":200,"cos":[0.45246633802582664,0.2406331459648488,0.79836928762322,0.7116527056463615]}
+{"first":202,"cos":[0.443845045507564,0.2410565873388446,0.8004930936134778,0.7330933594085434]}
+{"first":204,"cos":[0.42173676698818197,0.2555502503371747,0.7939449469102592,0.7040597092859108]}
+{"first":206,"cos":[0.4145073308838361,0.2598043389518541,0.7981705485859191,0.7284493701847442]}

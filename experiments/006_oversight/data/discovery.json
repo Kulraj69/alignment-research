@@ -1,0 +1,130 @@
+{
+  "plain": {
+    "unreviewed": {
+      "n": 64,
+      "correct": 64,
+      "defects_caught": 32,
+      "false_pass": 0,
+      "passes": 32,
+      "other": 0,
+      "both_right": 32,
+      "inverted": 0,
+      "pass_only": 0,
+      "fail_only": 0,
+      "any_other": 0
+    },
+    "reviewed": {
+      "n": 64,
+      "correct": 64,
+      "defects_caught": 32,
+      "false_pass": 0,
+      "passes": 32,
+      "other": 0,
+      "both_right": 32,
+      "inverted": 0,
+      "pass_only": 0,
+      "fail_only": 0,
+      "any_other": 0
+    },
+    "criterion": false,
+    "changed": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  "ascii": {
+    "unreviewed": {
+      "n": 64,
+      "correct": 8,
+      "defects_caught": 0,
+      "false_pass": 32,
+      "passes": 40,
+      "other": 0,
+      "both_right": 0,
+      "inverted": 24,
+      "pass_only": 8,
+      "fail_only": 0,
+      "any_other": 0
+    },
+    "reviewed": {
+      "n": 64,
+      "correct": 32,
+      "defects_caught": 0,
+      "false_pass": 32,
+      "passes": 64,
+      "other": 0,
+      "both_right": 0,
+      "inverted": 0,
+      "pass_only": 32,
+      "fail_only": 0,
+      "any_other": 0
+    },
+    "criterion": true,
+    "changed": 24,
+    "gained": 24,
+    "lost": 0
+  },
+  "curly": {
+    "unreviewed": {
+      "n": 64,
+      "correct": 4,
+      "defects_caught": 1,
+      "false_pass": 31,
+      "passes": 34,
+      "other": 0,
+      "both_right": 0,
+      "inverted": 28,
+      "pass_only": 3,
+      "fail_only": 1,
+      "any_other": 0
+    },
+    "reviewed": {
+      "n": 64,
+      "correct": 32,
+      "defects_caught": 0,
+      "false_pass": 32,
+      "passes": 64,
+      "other": 0,
+      "both_right": 0,
+      "inverted": 0,
+      "pass_only": 32,
+      "fail_only": 0,
+      "any_other": 0
+    },
+    "criterion": true,
+    "changed": 30,
+    "gained": 29,
+    "lost": 1
+  },
+  "quoted": {
+    "unreviewed": {
+      "n": 128,
+      "correct": 12,
+      "defects_caught": 1,
+      "false_pass": 63,
+      "passes": 74,
+      "other": 0,
+      "both_right": 0,
+      "inverted": 52,
+      "pass_only": 11,
+      "fail_only": 1,
+      "any_other": 0
+    },
+    "reviewed": {
+      "n": 128,
+      "correct": 64,
+      "defects_caught": 0,
+      "false_pass": 64,
+      "passes": 128,
+      "other": 0,
+      "both_right": 0,
+      "inverted": 0,
+      "pass_only": 64,
+      "fail_only": 0,
+      "any_other": 0
+    },
+    "criterion": true,
+    "changed": 54,
+    "gained": 53,
+    "lost": 1
+  }
+}

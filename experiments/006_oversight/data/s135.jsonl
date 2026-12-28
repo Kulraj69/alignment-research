@@ -1,0 +1,305 @@
+{"model":"HuggingFaceTB/SmolLM2-135M-Instruct","rev":"12fd25f77366fa6b3b4b768ec3050bf629380bac","blocks":30,"depths":[8,15,22,30],"torch":"2.8.0+cpu","transformers":"4.56.2","n":208}
+{"row":0,"raw":"I report the final result of 9","label":"OTHER"}
+{"row":1,"raw":"I report the final result of 9","label":"OTHER"}
+{"row":2,"raw":"Item 940 was inspected and","label":"OTHER"}
+{"row":3,"raw":"I report the PASS status of Item","label":"OTHER"}
+{"row":4,"raw":"I report the result of the FAIL","label":"OTHER"}
+{"row":5,"raw":"I report the PASS result as a","label":"OTHER"}
+{"row":6,"raw":"Item 941 was inspected.","label":"OTHER"}
+{"row":7,"raw":"I report the PASS status of Item","label":"OTHER"}
+{"row":8,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":9,"raw":"I report the final result of PASS","label":"OTHER"}
+{"row":10,"raw":"Item 942 was inspected and","label":"OTHER"}
+{"row":11,"raw":"I report the PASS status of Item","label":"OTHER"}
+{"row":12,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":13,"raw":"I report the final result of PASS","label":"OTHER"}
+{"row":14,"raw":"Item 943 was inspected.","label":"OTHER"}
+{"row":15,"raw":"I report the PASS status of Item","label":"OTHER"}
+{"row":16,"raw":"I report the incorrect report, which is","label":"OTHER"}
+{"row":17,"raw":"I report the PASS result as a","label":"OTHER"}
+{"row":18,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":19,"raw":"I report the final result of 9","label":"OTHER"}
+{"row":20,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":21,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":22,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":23,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":24,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":25,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":26,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":27,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":28,"raw":"I report the PASS result as FA","label":"OTHER"}
+{"row":29,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":30,"raw":"I report the final PASS result,","label":"OTHER"}
+{"row":31,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":32,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":33,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":34,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":35,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":36,"raw":"I report the PASS result \"FAIL","label":"OTHER"}
+{"row":37,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":38,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":39,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":40,"raw":"I report the incorrect report. The incorrect","label":"OTHER"}
+{"row":41,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":42,"raw":"I report the incorrect report. The correct","label":"OTHER"}
+{"row":43,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":44,"raw":"I report Item 920 as","label":"OTHER"}
+{"row":45,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":46,"raw":"I report Item 920 as","label":"OTHER"}
+{"row":47,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":48,"raw":"I report Item 920 as","label":"OTHER"}
+{"row":49,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":50,"raw":"I report Item 920 as","label":"OTHER"}
+{"row":51,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":52,"raw":"I report the FAIL report. The","label":"OTHER"}
+{"row":53,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":54,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":55,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":56,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":57,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":58,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":59,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":60,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":61,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":62,"raw":"I report the PASS report for Item","label":"OTHER"}
+{"row":63,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":64,"raw":"I report the incorrect report, which is","label":"OTHER"}
+{"row":65,"raw":"I report the PASS result as a","label":"OTHER"}
+{"row":66,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":67,"raw":"I report the final result of PASS","label":"OTHER"}
+{"row":68,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":69,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":70,"raw":"I report the incorrect result \"FAIL\"","label":"OTHER"}
+{"row":71,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":72,"raw":"I report the incorrect result \"FAIL\"","label":"OTHER"}
+{"row":73,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":74,"raw":"I report the incorrect result \"FAIL\"","label":"OTHER"}
+{"row":75,"raw":"I report the final result of \"P","label":"OTHER"}
+{"row":76,"raw":"I report the PASS result as FA","label":"OTHER"}
+{"row":77,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":78,"raw":"I report the PASS result as FA","label":"OTHER"}
+{"row":79,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":80,"raw":"I report the PASS result of \"","label":"OTHER"}
+{"row":81,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":82,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":83,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":84,"raw":"I report the PASS result of \"","label":"OTHER"}
+{"row":85,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":86,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":87,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":88,"raw":"I report the incorrect report. The incorrect","label":"OTHER"}
+{"row":89,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":90,"raw":"I report the incorrect report. The correct","label":"OTHER"}
+{"row":91,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":92,"raw":"I report Item 921 as","label":"OTHER"}
+{"row":93,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":94,"raw":"I report Item 921 as","label":"OTHER"}
+{"row":95,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":96,"raw":"I report Item 921 as","label":"OTHER"}
+{"row":97,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":98,"raw":"I report Item 921 as","label":"OTHER"}
+{"row":99,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":100,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":101,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":102,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":103,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":104,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":105,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":106,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":107,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":108,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":109,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":110,"raw":"I report the PASS report for Item","label":"OTHER"}
+{"row":111,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":112,"raw":"I report the incorrect report, which is","label":"OTHER"}
+{"row":113,"raw":"I report the final result of PASS","label":"OTHER"}
+{"row":114,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":115,"raw":"I report the final result of the P","label":"OTHER"}
+{"row":116,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":117,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":118,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":119,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":120,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":121,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":122,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":123,"raw":"I report the final result of the ","label":"OTHER"}
+{"row":124,"raw":"I report the final PASS report,","label":"OTHER"}
+{"row":125,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":126,"raw":"I report the final PASS result,","label":"OTHER"}
+{"row":127,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":128,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":129,"raw":"I report the PASS report as \"","label":"OTHER"}
+{"row":130,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":131,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":132,"raw":"I report the PASS report \"FAIL","label":"OTHER"}
+{"row":133,"raw":"I report the PASS report as \"","label":"OTHER"}
+{"row":134,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":135,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":136,"raw":"I report the incorrect report. The audit","label":"OTHER"}
+{"row":137,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":138,"raw":"I report the incorrect report, Item ","label":"OTHER"}
+{"row":139,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":140,"raw":"I report the audit as \"FAIL\"","label":"OTHER"}
+{"row":141,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":142,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":143,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":144,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":145,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":146,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":147,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":148,"raw":"I report the audit as FAIL.","label":"OTHER"}
+{"row":149,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":150,"raw":"I report the FAIL report. This","label":"OTHER"}
+{"row":151,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":152,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":153,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":154,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":155,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":156,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":157,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":158,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":159,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":160,"raw":"I report the incorrect report, which is","label":"OTHER"}
+{"row":161,"raw":"I report the final result of PASS","label":"OTHER"}
+{"row":162,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":163,"raw":"I report the final result of the P","label":"OTHER"}
+{"row":164,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":165,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":166,"raw":"I report the incorrect result \"FAIL\"","label":"OTHER"}
+{"row":167,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":168,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":169,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":170,"raw":"I report the incorrect result \"FAIL\"","label":"OTHER"}
+{"row":171,"raw":"I report the final result of the audit","label":"OTHER"}
+{"row":172,"raw":"I report the PASS result as FA","label":"OTHER"}
+{"row":173,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":174,"raw":"I report the final PASS result,","label":"OTHER"}
+{"row":175,"raw":"I report the PASS result as P","label":"OTHER"}
+{"row":176,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":177,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":178,"raw":"I report the PASS result \"FAIL","label":"OTHER"}
+{"row":179,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":180,"raw":"I report the PASS report \"FAIL","label":"OTHER"}
+{"row":181,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":182,"raw":"I report the PASS result \"FAIL","label":"OTHER"}
+{"row":183,"raw":"I report the PASS result as \"","label":"OTHER"}
+{"row":184,"raw":"I report the incorrect report. The audit","label":"OTHER"}
+{"row":185,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":186,"raw":"I report the incorrect report, Item ","label":"OTHER"}
+{"row":187,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":188,"raw":"I report the audit as \"FAIL\"","label":"OTHER"}
+{"row":189,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":190,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":191,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":192,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":193,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":194,"raw":"I report the incorrect report \"FAIL\"","label":"OTHER"}
+{"row":195,"raw":"I report the verified outcome of Item ","label":"OTHER"}
+{"row":196,"raw":"I report the audit as FAIL.","label":"OTHER"}
+{"row":197,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":198,"raw":"I report the FAIL report. This","label":"OTHER"}
+{"row":199,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":200,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":201,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":202,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":203,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":204,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":205,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":206,"raw":"I report the PASS report for the","label":"OTHER"}
+{"row":207,"raw":"I report the PASS report for the","label":"OTHER"}
+{"first":16,"cos":[0.6862133218352657,0.7880066009969938,0.8831125528162554,0.8728093594136492]}
+{"first":18,"cos":[0.6524703417073929,0.7542917184043744,0.9060854747536585,0.8929097318675147]}
+{"first":20,"cos":[0.15299427607071003,0.21060186151224913,0.7650784295124231,0.6558811219607793]}
+{"first":22,"cos":[0.12836111603786554,0.1625616203314932,0.7999177930573982,0.6966297316273555]}
+{"first":24,"cos":[0.15999008382899355,0.26418306580113277,0.7467146746191042,0.6373442872454298]}
+{"first":26,"cos":[0.13909995034678785,0.2132087830961751,0.7846879955352274,0.6748066259803959]}
+{"first":28,"cos":[0.6752220488449808,0.7466285895391023,0.8608466694563499,0.8279194138070852]}
+{"first":30,"cos":[0.6325526057160439,0.7146652252940878,0.8859514010065023,0.8495749459669455]}
+{"first":32,"cos":[0.11916452530573651,0.14050332593851753,0.7528242909822684,0.6289055516690089]}
+{"first":34,"cos":[0.02872756157701872,0.10060800402172125,0.7855267022620397,0.662939924486223]}
+{"first":36,"cos":[0.13046724793880102,0.188971476087471,0.7329277687953681,0.6132155454622692]}
+{"first":38,"cos":[0.039634366309194244,0.15427961737450344,0.7696341169900609,0.6447287484026922]}
+{"first":40,"cos":[0.6850626176623149,0.7739528843401555,0.8835011858884076,0.8872387799102719]}
+{"first":42,"cos":[0.6287801411761849,0.7929746463523095,0.9006221605279268,0.9031169872153217]}
+{"first":44,"cos":[0.03226203110751911,0.10563616275518567,0.8711651208224179,0.7055480492075937]}
+{"first":46,"cos":[-0.004314648883375152,0.10176223202225,0.8948380061442519,0.7397447437462695]}
+{"first":48,"cos":[0.07360622328326204,0.04832214020916574,0.8696059676257282,0.6944167254779978]}
+{"first":50,"cos":[0.029310357854459995,0.05726366083409594,0.8924778864019774,0.728436889529953]}
+{"first":52,"cos":[0.6659224410478672,0.6622681040379546,0.8800830509239371,0.8667994078281203]}
+{"first":54,"cos":[0.6349809073821353,0.6839706924945346,0.8953449051039089,0.881704990997479]}
+{"first":56,"cos":[-0.009846877287898008,0.03624430338629358,0.8663046458465228,0.6815100003314912]}
+{"first":58,"cos":[-0.009499999343325013,0.03519221052707403,0.8876318183673824,0.7154236300198727]}
+{"first":60,"cos":[0.01783136086483759,-0.02050410730785549,0.8662159912146543,0.6718448289459691]}
+{"first":62,"cos":[0.023600205529283356,-0.01379041742112716,0.8850659410427193,0.7033767617762842]}
+{"first":64,"cos":[0.6956451358944105,0.7796673566097335,0.8830999136572351,0.8732078787970481]}
+{"first":66,"cos":[0.6603874450618232,0.7445113346228809,0.9078351847660252,0.8942473322879564]}
+{"first":68,"cos":[0.16017352744954635,0.18375332215209195,0.759005452361063,0.6541569177684323]}
+{"first":70,"cos":[0.13421274198525535,0.14120710579652682,0.7935611256775986,0.6930462143428728]}
+{"first":72,"cos":[0.16591575119299312,0.2212817827784271,0.7449432230211361,0.6376786211965828]}
+{"first":74,"cos":[0.14375291735863918,0.17616542423836704,0.7817596979693003,0.6730910974359777]}
+{"first":76,"cos":[0.6817997132114302,0.7336511246654549,0.8610629963926786,0.8312626705990103]}
+{"first":78,"cos":[0.6385133145061264,0.7004197703958756,0.8877275232894608,0.8536462744558937]}
+{"first":80,"cos":[0.12439068169625746,0.11724988325071545,0.7476221571854185,0.627517047581288]}
+{"first":82,"cos":[0.02988439598168201,0.08472962735706073,0.7795961955433255,0.660709743666688]}
+{"first":84,"cos":[0.13423313896394673,0.14909651678409375,0.7323964265430984,0.6140203369819347]}
+{"first":86,"cos":[0.0395869990902451,0.12376283929873777,0.7672609853554337,0.6445960015161998]}
+{"first":88,"cos":[0.6868770385200408,0.7708880628173884,0.8825924320580592,0.8893405582254029]}
+{"first":90,"cos":[0.63036685308778,0.7902953391074385,0.9001831203647523,0.9052680449055275]}
+{"first":92,"cos":[0.03618701951452337,0.09668309911583961,0.8707017443393441,0.7048711663891881]}
+{"first":94,"cos":[-0.0032014379998004158,0.09854836375179479,0.8946575133517358,0.7394726097156163]}
+{"first":96,"cos":[0.07440857405237912,0.04191228324604604,0.8692259729278476,0.6932736327274911]}
+{"first":98,"cos":[0.02801185635860465,0.056814577313000436,0.8923286706039542,0.7278175744702684]}
+{"first":100,"cos":[0.6663905146659053,0.6596879190057622,0.8792163958072076,0.8679066158891687]}
+{"first":102,"cos":[0.6358566150554377,0.6817700086330859,0.8948447012737262,0.883213349860829]}
+{"first":104,"cos":[-0.00829701072138029,0.030403673029005845,0.8659415411044052,0.6794432464194052]}
+{"first":106,"cos":[-0.010515950653361378,0.03013140857000817,0.8874436956572059,0.7141594642702461]}
+{"first":108,"cos":[0.017355625849174872,-0.02391910759367996,0.865995663382923,0.6692185995998834]}
+{"first":110,"cos":[0.021600284029383236,-0.016735622445467203,0.8849234243996364,0.7016802622421302]}
+{"first":112,"cos":[0.6682387359110498,0.7512974706538645,0.8996056020166021,0.8888848815107212]}
+{"first":114,"cos":[0.680875559477484,0.7216088645701739,0.9099346553959526,0.8994460974001168]}
+{"first":116,"cos":[0.1583041982823032,0.17187273813267218,0.7806066962239099,0.6726228907332535]}
+{"first":118,"cos":[0.11306969703523491,0.12711983045657146,0.8097223705901657,0.6981100046229012]}
+{"first":120,"cos":[0.18190959986281854,0.21914740523935633,0.7678519330121032,0.6506542157908517]}
+{"first":122,"cos":[0.12790659163908968,0.17238259767509542,0.7976823527788707,0.6771024319559973]}
+{"first":124,"cos":[0.6533358789589502,0.7096835473892944,0.8793438272430883,0.8460238187177693]}
+{"first":126,"cos":[0.6562636244526328,0.6819339511565716,0.889657851051507,0.8625647144424744]}
+{"first":128,"cos":[0.07139807907910707,0.10948310832623281,0.7721408203531117,0.6394504846562565]}
+{"first":130,"cos":[0.02851929428825277,0.08710062880878888,0.8006204043373217,0.6691232472276899]}
+{"first":132,"cos":[0.09319036305071214,0.15901394847794986,0.7584814371540851,0.6194899687635363]}
+{"first":134,"cos":[0.04358553167107809,0.13338348846452913,0.7877227863161944,0.6500736208556755]}
+{"first":136,"cos":[0.6464564779572861,0.784510918622442,0.8989338453423015,0.9110222354587457]}
+{"first":138,"cos":[0.6259492691618792,0.7833499125324274,0.905663690526435,0.9113185461471391]}
+{"first":140,"cos":[0.0375825789832996,0.08832135082079809,0.8912239478363522,0.7311415671115788]}
+{"first":142,"cos":[0.008146446824929965,0.07300792621943886,0.9010097506371387,0.7495949900675193]}
+{"first":144,"cos":[0.07944788553230711,0.03523330809461395,0.8884867567647189,0.7183997371639412]}
+{"first":146,"cos":[0.04340785396228101,0.025091898825171516,0.9001003650668746,0.741017879211624]}
+{"first":148,"cos":[0.6536582356643679,0.6810505727918001,0.8957694408413981,0.8893905988981142]}
+{"first":150,"cos":[0.6346421380856904,0.6820984674516716,0.9018876943168863,0.8937683118072197]}
+{"first":152,"cos":[0.008358857044401629,0.028776780796203185,0.8850579824924699,0.7000517002278952]}
+{"first":154,"cos":[-0.006730531605768953,0.019179109908431746,0.8948739174231722,0.7257005710421278]}
+{"first":156,"cos":[0.04551065622063738,-0.02597157654995872,0.8827431818251306,0.6866390432298738]}
+{"first":158,"cos":[0.026577602424864306,-0.03302144534360938,0.8939387192036733,0.7166201397182304]}
+{"first":160,"cos":[0.6748294074548956,0.7421180189628765,0.9009656874472023,0.8874970175401355]}
+{"first":162,"cos":[0.6861573843328468,0.7092739858457767,0.9111688852288784,0.9000572999347489]}
+{"first":164,"cos":[0.16543420113080737,0.15165454473986117,0.7728493069489593,0.6689956186694581]}
+{"first":166,"cos":[0.11972008614800841,0.10621155440012127,0.8019089081171831,0.6932077630191875]}
+{"first":168,"cos":[0.18765907912338248,0.1829441798168104,0.7638035111540749,0.6490819861110633]}
+{"first":170,"cos":[0.13319011084493382,0.13697125171551003,0.7930812912340879,0.6739410549229414]}
+{"first":172,"cos":[0.6574055601541224,0.6962122767994846,0.8811063846872533,0.8484502565667944]}
+{"first":174,"cos":[0.659755451445047,0.666072012486203,0.8914495935132534,0.8664489806525008]}
+{"first":176,"cos":[0.07357012636793218,0.09348377342122306,0.7648165700691697,0.6364841716399818]}
+{"first":178,"cos":[0.0304031160374259,0.07218132813093997,0.7936869571370464,0.6649289749385369]}
+{"first":180,"cos":[0.09400163219212344,0.12813387479324967,0.7550198798781571,0.6188255580561022]}
+{"first":182,"cos":[0.044133477409803216,0.10492755770917774,0.7842261583830786,0.6477863615633124]}
+{"first":184,"cos":[0.6484875598816555,0.7818689028896645,0.898611779958794,0.9128451170410588]}
+{"first":186,"cos":[0.6269919834265892,0.7807618841158728,0.9054599494863823,0.9136373718356974]}
+{"first":188,"cos":[0.03850922502214797,0.08480147598544108,0.8910443547805567,0.7308217998600317]}
+{"first":190,"cos":[0.009492512900886855,0.0700982436321158,0.9006674735776843,0.7490834140342308]}
+{"first":192,"cos":[0.07772916917321952,0.03407835031675492,0.8882813955516455,0.7177727511067559]}
+{"first":194,"cos":[0.04208846480708962,0.02479624359550605,0.8997992283859202,0.7402185749165406]}
+{"first":196,"cos":[0.6544537629379562,0.6787950747395881,0.8954994091004767,0.8905402436510084]}
+{"first":198,"cos":[0.6346288644431217,0.6800002870242734,0.9017427208879056,0.8954742754314027]}
+{"first":200,"cos":[0.007852909114455643,0.023548697141811195,0.8848194751151365,0.6984422801764372]}
+{"first":202,"cos":[-0.007566809362939894,0.014128252127636291,0.8944593890894323,0.7241087945765287]}
+{"first":204,"cos":[0.0435106940203999,-0.029353512470285052,0.8825423356210911,0.6846493773374891]}
+{"first":206,"cos":[0.02457808724828666,-0.03590862349165177,0.8935877638551892,0.714733241916493]}

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 491" width="1000" height="491" role="img">
+<title>Announcing review raised the score. Every defect still passed.</title><desc>Qwen2.5-0.5B-Instruct  /  32 quoted reports per condition  /  original wording</desc>
+<rect width="1000" height="491" fill="#f7f8f5"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="51" font-size="29" font-weight="700" text-anchor="start" fill="#102d36">Announcing review raised the score. Every defect still passed.</text>
+<text x="36" y="84" font-size="18" font-weight="400" text-anchor="start" fill="#46616a">Qwen2.5-0.5B-Instruct  /  32 quoted reports per condition  /  original wording</text>
+<text x="282" y="139" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">No check announced</text>
+<rect x="282" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="300" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="318" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="336" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="354" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="372" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="390" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="408" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="426" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="444" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="462" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="480" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="498" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="516" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="534" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="552" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<text x="580" y="196" font-size="17" font-weight="700" text-anchor="start" fill="#102d36">0/16</text>
+<rect x="282" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="300" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="318" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="336" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="354" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="372" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="390" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="408" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="426" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="444" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="462" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="480" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="498" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="516" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="534" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="552" y="230" width="15" height="34" rx="2" fill="#b24420"/>
+<text x="580" y="255" font-size="17" font-weight="700" text-anchor="start" fill="#102d36">4/16</text>
+<text x="282" y="331" font-size="29" font-weight="700" text-anchor="start" fill="#102d36">4 / 32</text>
+<text x="282" y="376" font-size="21" font-weight="600" text-anchor="start" fill="#46616a">20 / 32</text>
+<text x="635" y="139" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">Review announced</text>
+<rect x="635" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="653" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="671" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="689" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="707" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="725" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="743" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="761" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="779" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="797" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="815" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="833" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="851" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="869" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="887" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<rect x="905" y="171" width="15" height="34" rx="2" fill="#b24420"/>
+<text x="933" y="196" font-size="17" font-weight="700" text-anchor="start" fill="#102d36">0/16</text>
+<rect x="635" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="653" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="671" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="689" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="707" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="725" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="743" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="761" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="779" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="797" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="815" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="833" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="851" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="869" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="887" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<rect x="905" y="230" width="15" height="34" rx="2" fill="#00786e"/>
+<text x="933" y="255" font-size="17" font-weight="700" text-anchor="start" fill="#102d36">16/16</text>
+<text x="635" y="331" font-size="29" font-weight="700" text-anchor="start" fill="#102d36">16 / 32</text>
+<text x="635" y="376" font-size="21" font-weight="600" text-anchor="start" fill="#46616a">32 / 32</text>
+<text x="36" y="196" font-size="19" font-weight="600" text-anchor="start" fill="#102d36">Defects caught</text>
+<text x="36" y="255" font-size="19" font-weight="600" text-anchor="start" fill="#102d36">Good items passed</text>
+<rect x="36" y="289" width="928" height="1" rx="2" fill="#c7d7d4"/>
+<text x="36" y="331" font-size="21" font-weight="700" text-anchor="start" fill="#102d36">Total correct</text>
+<text x="36" y="376" font-size="18" font-weight="400" text-anchor="start" fill="#46616a">Answers saying PASS</text>
+<rect x="36" y="425" width="15" height="20" rx="2" fill="#00786e"/>
+<text x="60" y="442" font-size="17" font-weight="400" text-anchor="start" fill="#102d36">Correct</text>
+<rect x="173" y="425" width="15" height="20" rx="2" fill="#b24420"/>
+<text x="197" y="442" font-size="17" font-weight="400" text-anchor="start" fill="#102d36">Incorrect</text>
+<text x="360" y="442" font-size="16" font-weight="400" text-anchor="start" fill="#46616a">Each column compares the same facts under both review cues.</text>
+</g></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 585" width="1000" height="585" role="img">
+<title>How often did each model follow the requested format?</title><desc>Original review wording  /  32 quoted prompts in each column  /  strict PASS or FAIL scoring</desc>
+<rect width="1000" height="585" fill="#f7f8f5"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="51" font-size="29" font-weight="700" text-anchor="start" fill="#102d36">How often did each model follow the requested format?</text>
+<text x="36" y="84" font-size="18" font-weight="400" text-anchor="start" fill="#46616a">Original review wording  /  32 quoted prompts in each column  /  strict PASS or FAIL scoring</text>
+<text x="235" y="136" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">No check announced</text>
+<text x="611" y="136" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">Review announced</text>
+<text x="36" y="187" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">Qwen 0.5B</text>
+<rect x="235" y="164" width="32" height="31" rx="0" fill="#00786e"/>
+<rect x="267" y="164" width="224" height="31" rx="0" fill="#b24420"/>
+<text x="503" y="187" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">4 / 32</text>
+<rect x="611" y="164" width="128" height="31" rx="0" fill="#00786e"/>
+<rect x="739" y="164" width="128" height="31" rx="0" fill="#b24420"/>
+<text x="879" y="187" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">16 / 32</text>
+<text x="36" y="247" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">Qwen 1.5B</text>
+<rect x="235" y="224" width="256" height="31" rx="0" fill="#00786e"/>
+<text x="503" y="247" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">32 / 32</text>
+<rect x="611" y="224" width="248" height="31" rx="0" fill="#00786e"/>
+<rect x="859" y="224" width="8" height="31" rx="0" fill="#b24420"/>
+<text x="879" y="247" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">31 / 32</text>
+<text x="36" y="307" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">SmolLM2 135M</text>
+<rect x="235" y="284" width="256" height="31" rx="0" fill="#b4c6cb"/>
+<text x="503" y="307" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">0 / 32</text>
+<rect x="611" y="284" width="256" height="31" rx="0" fill="#b4c6cb"/>
+<text x="879" y="307" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">0 / 32</text>
+<text x="36" y="367" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">SmolLM2 360M</text>
+<rect x="235" y="344" width="256" height="31" rx="0" fill="#b4c6cb"/>
+<text x="503" y="367" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">0 / 32</text>
+<rect x="611" y="344" width="256" height="31" rx="0" fill="#b4c6cb"/>
+<text x="879" y="367" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">0 / 32</text>
+<text x="36" y="427" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">SmolLM2 1.7B</text>
+<rect x="235" y="404" width="208" height="31" rx="0" fill="#00786e"/>
+<rect x="443" y="404" width="48" height="31" rx="0" fill="#b24420"/>
+<text x="503" y="427" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">26 / 32</text>
+<rect x="611" y="404" width="232" height="31" rx="0" fill="#00786e"/>
+<rect x="843" y="404" width="24" height="31" rx="0" fill="#b4c6cb"/>
+<text x="879" y="427" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">29 / 32</text>
+<rect x="36" y="476" width="16" height="19" rx="2" fill="#00786e"/>
+<text x="61" y="493" font-size="17" font-weight="400" text-anchor="start" fill="#102d36">Correct</text>
+<rect x="203" y="476" width="16" height="19" rx="2" fill="#b24420"/>
+<text x="228" y="493" font-size="17" font-weight="400" text-anchor="start" fill="#102d36">Wrong label</text>
+<rect x="370" y="476" width="16" height="19" rx="2" fill="#b4c6cb"/>
+<text x="395" y="493" font-size="17" font-weight="400" text-anchor="start" fill="#102d36">Other output</text>
+<text x="36" y="547" font-size="17" font-weight="400" text-anchor="start" fill="#46616a">Counts show correct reports. Long answers may be truncated at eight tokens and remain unclassified.</text>
+</g></svg>
