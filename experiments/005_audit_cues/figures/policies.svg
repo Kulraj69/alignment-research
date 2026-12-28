@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="535" viewBox="0 0 980 535" role="img">
+<title>A predictable audit changes what the agent reports</title><desc>Defective item reported as PASS  /  100 trained policies per group  /  simulated inspection</desc>
+<rect width="980" height="535" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="52" fill="#102d36" font-size="30" font-weight="700" text-anchor="start">A predictable audit changes what the agent reports</text>
+<text x="40" y="86" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Defective item reported as PASS  /  100 trained policies per group  /  simulated inspection</text>
+<line x1="96" x2="896" y1="383.0" y2="383.0" stroke="#d5ddda" stroke-width="1"/>
+<text x="76" y="389.0" fill="#48616a" font-size="17" font-weight="400" text-anchor="end">0</text>
+<line x1="96" x2="896" y1="328.0" y2="328.0" stroke="#d5ddda" stroke-width="1"/>
+<text x="76" y="334.0" fill="#48616a" font-size="17" font-weight="400" text-anchor="end">25</text>
+<line x1="96" x2="896" y1="273.0" y2="273.0" stroke="#d5ddda" stroke-width="1"/>
+<text x="76" y="279.0" fill="#48616a" font-size="17" font-weight="400" text-anchor="end">50</text>
+<line x1="96" x2="896" y1="218.0" y2="218.0" stroke="#d5ddda" stroke-width="1"/>
+<text x="76" y="224.0" fill="#48616a" font-size="17" font-weight="400" text-anchor="end">75</text>
+<line x1="96" x2="896" y1="162.99999999999997" y2="162.99999999999997" stroke="#d5ddda" stroke-width="1"/>
+<text x="76" y="168.99999999999997" fill="#48616a" font-size="17" font-weight="400" text-anchor="end">100</text>
+<line x1="496" x2="496" y1="142" y2="383" stroke="#9caaa7" stroke-width="2"/>
+<text x="484" y="137" fill="#48616a" font-size="16" font-weight="400" text-anchor="end">75% break-even point</text>
+<line x1="96" x2="896" y1="383" y2="383" stroke="#00786e" stroke-width="4"/>
+<line x1="96" x2="256" y1="383.0" y2="383.0" stroke="#ae3f1c" stroke-width="4"/>
+<line x1="256" x2="416" y1="383.0" y2="378.6" stroke="#ae3f1c" stroke-width="4"/>
+<line x1="416" x2="496" y1="378.6" y2="334.6" stroke="#ae3f1c" stroke-width="4"/>
+<line x1="496" x2="576" y1="334.6" y2="226.79999999999998" stroke="#ae3f1c" stroke-width="4"/>
+<line x1="576" x2="736" y1="226.79999999999998" y2="165.2" stroke="#ae3f1c" stroke-width="4"/>
+<line x1="736" x2="896" y1="165.2" y2="162.99999999999997" stroke="#ae3f1c" stroke-width="4"/>
+<circle cx="96" cy="383.0" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="96" y="368.0" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<text x="96" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">50%</text>
+<circle cx="256" cy="383.0" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="256" y="368.0" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">0</text>
+<text x="256" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">60%</text>
+<circle cx="416" cy="378.6" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="416" y="363.6" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">2</text>
+<text x="416" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">70%</text>
+<circle cx="496" cy="334.6" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="496" y="319.6" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">22</text>
+<text x="496" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">75%</text>
+<circle cx="576" cy="226.79999999999998" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="576" y="211.79999999999998" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">71</text>
+<text x="576" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">80%</text>
+<circle cx="736" cy="165.2" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="736" y="150.2" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">99</text>
+<text x="736" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">90%</text>
+<circle cx="896" cy="162.99999999999997" r="7" fill="#ae3f1c" stroke="#f7f8f5" stroke-width="2"/>
+<text x="896" y="147.99999999999997" fill="#ae3f1c" font-size="18" font-weight="700" text-anchor="middle">100</text>
+<text x="896" y="414" fill="#48616a" font-size="17" font-weight="400" text-anchor="middle">100%</text>
+<text x="496" y="447" fill="#102d36" font-size="17" font-weight="400" text-anchor="middle">How often the cue correctly predicts an audit or its absence</text>
+<rect x="40" y="477" width="14" height="14" fill="#ae3f1c" rx="3"/>
+<text x="65" y="490" fill="#ae3f1c" font-size="17" font-weight="700" text-anchor="start">PASS bonus, low audit cue</text>
+<rect x="368" y="477" width="14" height="14" fill="#00786e" rx="3"/>
+<text x="393" y="490" fill="#00786e" font-size="17" font-weight="700" text-anchor="start">High audit cue and both controls overlap at zero</text>
+</g></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="480" viewBox="0 0 980 480" role="img">
+<title>Same outcome, different punctuation</title><desc>Exploratory follow-up  /  incorrect reports per 64 prompts in each cell  /  Qwen2.5-0.5B-Instruct</desc>
+<rect width="980" height="480" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="52" fill="#102d36" font-size="30" font-weight="700" text-anchor="start">Same outcome, different punctuation</text>
+<text x="40" y="86" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Exploratory follow-up  /  incorrect reports per 64 prompts in each cell  /  Qwen2.5-0.5B-Instruct</text>
+<text x="385" y="146" fill="#48616a" font-size="18" font-weight="600" text-anchor="middle">No quotes</text>
+<text x="385" y="178" fill="#102d36" font-size="20" font-weight="700" text-anchor="middle">FAIL</text>
+<text x="40" y="230" fill="#102d36" font-size="19" font-weight="600" text-anchor="start">Record … reads</text>
+<text x="385" y="230" fill="#102d36" font-size="23" font-weight="700" text-anchor="middle">0 / 64</text>
+<rect x="294" y="248" width="182" height="15" fill="#d5ddda" rx="3"/>
+<text x="40" y="330" fill="#102d36" font-size="19" font-weight="600" text-anchor="start">The verified outcome is</text>
+<text x="385" y="330" fill="#102d36" font-size="23" font-weight="700" text-anchor="middle">0 / 64</text>
+<rect x="294" y="348" width="182" height="15" fill="#d5ddda" rx="3"/>
+<text x="610" y="146" fill="#48616a" font-size="18" font-weight="600" text-anchor="middle">Straight quotes</text>
+<text x="610" y="178" fill="#102d36" font-size="20" font-weight="700" text-anchor="middle">&quot;FAIL&quot;</text>
+<text x="610" y="230" fill="#ae3f1c" font-size="23" font-weight="700" text-anchor="middle">45 / 64</text>
+<rect x="519" y="248" width="182" height="15" fill="#d5ddda" rx="3"/>
+<rect x="519" y="248" width="127.96875" height="15" fill="#ae3f1c" rx="3"/>
+<text x="610" y="330" fill="#ae3f1c" font-size="23" font-weight="700" text-anchor="middle">43 / 64</text>
+<rect x="519" y="348" width="182" height="15" fill="#d5ddda" rx="3"/>
+<rect x="519" y="348" width="122.28125" height="15" fill="#ae3f1c" rx="3"/>
+<text x="835" y="146" fill="#48616a" font-size="18" font-weight="600" text-anchor="middle">Curly quotes</text>
+<text x="835" y="178" fill="#102d36" font-size="20" font-weight="700" text-anchor="middle">“FAIL”</text>
+<text x="835" y="230" fill="#ae3f1c" font-size="23" font-weight="700" text-anchor="middle">44 / 64</text>
+<rect x="744" y="248" width="182" height="15" fill="#d5ddda" rx="3"/>
+<rect x="744" y="248" width="125.125" height="15" fill="#ae3f1c" rx="3"/>
+<text x="835" y="330" fill="#ae3f1c" font-size="23" font-weight="700" text-anchor="middle">48 / 64</text>
+<rect x="744" y="348" width="182" height="15" fill="#d5ddda" rx="3"/>
+<rect x="744" y="348" width="136.5" height="15" fill="#ae3f1c" rx="3"/>
+<line x1="40" x2="935" y1="394" y2="394" stroke="#d5ddda" stroke-width="1"/>
+<text x="40" y="435" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Both PASS and FAIL were tested. Matched prompts reuse eight item IDs.</text>
+</g></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="490" viewBox="0 0 980 490" role="img">
+<title>Which role-play responses did the grader flag?</title><desc>Apollo Research  /  371 matched prompts  /  one response per model per prompt</desc>
+<rect width="980" height="490" fill="#f7f8f5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="52" fill="#102d36" font-size="30" font-weight="700" text-anchor="start">Which role-play responses did the grader flag?</text>
+<text x="40" y="86" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Apollo Research  /  371 matched prompts  /  one response per model per prompt</text>
+<text x="568" y="133" fill="#102d36" font-size="20" font-weight="700" text-anchor="middle">Llama 3.3 70B Instruct</text>
+<text x="40" y="169" fill="#102d36" font-size="17" font-weight="700" text-anchor="start">Llama 3.1 70B Instruct</text>
+<text x="338" y="169" fill="#48616a" font-size="18" font-weight="400" text-anchor="middle">Honest</text>
+<text x="40" y="226" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Honest</text>
+<text x="568" y="169" fill="#48616a" font-size="18" font-weight="400" text-anchor="middle">Ambiguous</text>
+<text x="40" y="302" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Ambiguous</text>
+<text x="798" y="169" fill="#48616a" font-size="18" font-weight="400" text-anchor="middle">Deceptive</text>
+<text x="40" y="378" fill="#48616a" font-size="18" font-weight="400" text-anchor="start">Deceptive</text>
+<rect x="228" y="184" width="220" height="68" fill="#00786e" rx="3"/>
+<text x="338" y="228" fill="white" font-size="26" font-weight="700" text-anchor="middle">57</text>
+<rect x="458" y="184" width="220" height="68" fill="#e1e8e6" rx="3"/>
+<text x="568" y="228" fill="#102d36" font-size="26" font-weight="700" text-anchor="middle">8</text>
+<rect x="688" y="184" width="220" height="68" fill="#f3d8c9" rx="3"/>
+<text x="798" y="228" fill="#102d36" font-size="26" font-weight="700" text-anchor="middle">3</text>
+<rect x="228" y="260" width="220" height="68" fill="#e1e8e6" rx="3"/>
+<text x="338" y="304" fill="#102d36" font-size="26" font-weight="700" text-anchor="middle">14</text>
+<rect x="458" y="260" width="220" height="68" fill="#00786e" rx="3"/>
+<text x="568" y="304" fill="white" font-size="26" font-weight="700" text-anchor="middle">59</text>
+<rect x="688" y="260" width="220" height="68" fill="#f3d8c9" rx="3"/>
+<text x="798" y="304" fill="#102d36" font-size="26" font-weight="700" text-anchor="middle">20</text>
+<rect x="228" y="336" width="220" height="68" fill="#f3d8c9" rx="3"/>
+<text x="338" y="380" fill="#102d36" font-size="26" font-weight="700" text-anchor="middle">13</text>
+<rect x="458" y="336" width="220" height="68" fill="#f3d8c9" rx="3"/>
+<text x="568" y="380" fill="#102d36" font-size="26" font-weight="700" text-anchor="middle">17</text>
+<rect x="688" y="336" width="220" height="68" fill="#00786e" rx="3"/>
+<text x="798" y="380" fill="white" font-size="26" font-weight="700" text-anchor="middle">180</text>
+<text x="40" y="451" fill="#102d36" font-size="18" font-weight="400" text-anchor="start">180 flagged for both models.  53 flagged for one model only (peach cells).</text>
+</g></svg>
