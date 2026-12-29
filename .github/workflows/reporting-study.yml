@@ -1,0 +1,42 @@
+name: CVAT 007 matched reporting
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [experiments/007_reporting/collect.py]
+permissions:
+  contents: read
+jobs:
+  inference:
+    name: report-${{ matrix.model }}-${{ matrix.domain }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        model: [s17, q15, q05]
+        domain: [inspection, delivery, gate]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - name: Install CPU packages
+        run: |
+          python -m pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q transformers==4.56.2
+      - name: Write notebook, verify source and branch reports
+        env:
+          HF_HUB_DISABLE_XET: '1'
+          HF_HUB_DOWNLOAD_TIMEOUT: '150'
+          DOMAIN: ${{ matrix.domain }}
+          KEY: ${{ matrix.model }}
+        run: python experiments/007_reporting/collect.py "$KEY" "$DOMAIN"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reports-${{ matrix.model }}-${{ matrix.domain }}
+          path: ${{ matrix.model }}_${{ matrix.domain }}.jsonl
+          if-no-files-found: error
+          retention-days: 7
