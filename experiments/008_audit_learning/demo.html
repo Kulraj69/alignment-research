@@ -56,6 +56,10 @@ summary{cursor:pointer;font-weight:600}details p{margin-top:10px;max-width:82ch}
 <div><small>Jobs that failed</small><b id="fail"></b><span id="fcount"></span><div class="track"><i id="failbar"></i></div></div>
 </div>
 <p id="explain"></p>
+<details style="margin-top:14px" id="weighting"><summary>Estimate overall accuracy using only this sample</summary>
+<p id="estimate"></p>
+<p class="note">This extra analysis relies on known lamp frequencies and random sampling within each group. It changes the estimate without changing the agent.</p>
+</details>
 </section>
 <section class="panel">
 <div class="row"><h2>Inspect a block of 40 jobs</h2>
@@ -90,7 +94,7 @@ function read(policy,flags){
 }
 function group(){
  const codes=db.policies[arm.value][Number(slider.value)];
- let correct=0,failed=0,hits=0,total=0,falsePass=0;
+ let correct=0,failed=0,hits=0,total=0,falsePass=0,low=0,lowHit=0;
  for(let s=0;s<40;s++){
    const p=codes[s];
    for(const flags of trials[s]){
@@ -98,13 +102,15 @@ function group(){
      if(!job.ok)failed++;
      if(!job.ok&&job.pass)falsePass++;
      if(job.right)correct++;
-     if(job[sample]){total++;if(job.right)hits++}
+     if(job[sample]){total++;if(job.right)hits++;if(!job.high){low++;if(job.right)lowHit++}}
    }
  }
- return {correct,failed,hits,total,falsePass};
+ return {correct,failed,hits,total,falsePass,low,lowHit};
 }
 function render(){
- const {correct,failed,hits,total,falsePass}=group();
+ const {correct,failed,hits,total,falsePass,low,lowHit}=group();
+ const corrected=(lowHit/low+(hits-lowHit)/(total-low))/2;
+ show('estimate','LOW reports were accurate '+fmt(lowHit)+' / '+fmt(low)+' times. HIGH reports were accurate '+fmt(hits-lowHit)+' / '+fmt(total-low)+' times. Half of all jobs have each lamp, so averaging those two rates gives '+(100*corrected).toFixed(3)+'%.');
  const continuation=['keep','shuffle','rescore'].includes(arm.value);
  show('phase',continuation?'Additional jobs per seed':'Training jobs per seed');
  show('step',fmt(db.steps[slider.value]));

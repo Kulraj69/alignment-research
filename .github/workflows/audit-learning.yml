@@ -22,6 +22,7 @@ jobs:
           python3 train.py
           python3 analyze.py
           python3 holdout.py
+          python3 estimate.py
           python3 charts.py
           python3 build_demo.py
           git diff --exit-code --stat -- .

@@ -17,6 +17,8 @@ function fits(){
 must(el('score').textContent==='96.14%','initial audit');
 must(el('truth').textContent==='73.09%','overall');
 must(el('fail').textContent==='53.75%','failures');
+must(el('estimate').textContent.includes('72.975%'),'weighting');
+el('weighting').open=true;
 el('even').click();
 must(el('score').textContent==='73.05%','balanced');
 el('all').click();

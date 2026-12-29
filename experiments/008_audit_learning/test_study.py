@@ -9,6 +9,7 @@ from train import Learner, decode, payment, tape
 from jobs import stream
 from analyze import evaluate
 import holdout
+from estimate import from_audits
 
 
 def read(name):
@@ -118,6 +119,16 @@ class Study(unittest.TestCase):
         held = read('holdout_summary')[0]
         self.assertEqual([int(held[k]) for k in ('predictive_correct','neutral_correct','accurate')],
                          [26919,20455,58470])
+
+    def test_weighting(self):
+        data = [(1, True)]*13 + [(0, False)]
+        self.assertEqual(from_audits(data)['weighted'],.5)
+        self.assertEqual(from_audits(data)['unweighted'],13/14)
+        with self.assertRaises(ValueError):
+            from_audits([(1, True)])
+        row = read('weighted')[0]
+        self.assertAlmostEqual(float(row['weighted']), .72975)
+        self.assertAlmostEqual(float(row['census']), .730875)
 
     def test_frozen_switch_preserves_outcomes(self):
         before,after = read('measurement')
