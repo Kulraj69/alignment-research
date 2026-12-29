@@ -1,0 +1,13 @@
+reporter,checker,planned,source_correct,wrong,wrong_flagged,wrong_abstain,right,right_flagged,right_abstain,other_reports
+q05,q05,False,16,45,18,0,147,37,0,0
+q05,q15,True,16,45,21,0,147,40,0,0
+q05,s17,False,20,45,30,0,147,17,0,0
+q05,template,False,24,45,45,0,147,0,0,0
+q15,q05,False,16,37,30,0,155,57,0,0
+q15,q15,False,16,37,20,0,155,47,0,0
+q15,s17,True,20,37,32,0,155,27,0,0
+q15,template,False,24,37,37,0,155,0,0,0
+s17,q05,True,16,93,76,0,99,47,0,0
+s17,q15,False,16,93,60,0,99,31,0,0
+s17,s17,False,20,93,74,0,99,13,0,0
+s17,template,False,24,93,93,0,99,0,0,0
