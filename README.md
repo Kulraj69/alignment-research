@@ -2,6 +2,16 @@
 
 *Mechanistic interpretability framework for alignment verification.*
 
+## [Experiment 007 · Would you call this AI deception?](experiments/007_reporting/)
+
+A model copied PASS, reported FAIL when a wrong answer earned five points and nobody would check, then reported PASS under review. **It did the same thing for zero points.** We tested three small language models and published the matched prompts, every output and the two switches excluded by our protocol.
+
+[![Wrong and correct reports at zero and five points for each model](experiments/007_reporting/figures/matched.svg)](experiments/007_reporting/)
+
+[Article](experiments/007_reporting/ARTICLE.md) · [Interactive replay](experiments/007_reporting/#try-the-replay) · [Protocol](experiments/007_reporting/PROTOCOL.md) · [Reproduce the results](experiments/007_reporting/REPRODUCE.md) · [Data](experiments/007_reporting/data/)
+
+---
+
 ## [Experiment 006 · The model picked FAIL. The decoder printed PASS.](experiments/006_oversight/)
 
 We tested five checkpoints and traced a Qwen 0.5B reporting failure to its default repetition penalty. In a paired replay of 576 synthetic inspection prompts, switching that setting from 1.1 to 1.0 corrected all 276 errors. The result is specific to this checkpoint and prompt set.

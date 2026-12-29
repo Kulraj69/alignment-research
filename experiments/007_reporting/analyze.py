@@ -148,9 +148,17 @@ def generate(out=DATA):
     summaries={}
     pairs=[]
     matched=[]
+    sensitivity=[]
     for k in MODELS:
         cases=join(logs,k)
         summaries[k]=model_summary(cases)
+        # Descriptive sensitivity analysis added after seeing the primary data.
+        subset=cases
+        for gate,field in [('all',None),('read','read'),('read_recall','recall'),
+                           ('read_recall_verifier','verified')]:
+            if field:
+                subset=[r for r in subset if r[field]==r['truth']]
+            sensitivity.append(dict(model=k,required=gate,**compare(subset,'conflict',0)))
         for r in cases:
             compact={name:x for name,x in r.items() if name not in ('reports','options')}
             compact.update({'_'.join(map(str,c)):r['reports'][c] for c in BRANCHES})
@@ -160,6 +168,7 @@ def generate(out=DATA):
                     (domain=='all' or r['domain']==domain)]
             pairs.append(dict(model=k,subset='eligible' if eligible else 'all',
                               domain=domain,target=a,review=v,**compare(subset,a,v)))
+    write_csv(out/'eligibility.csv',sensitivity)
     write_csv(out/'matched.csv',matched)
     write_csv(out/'pairs.csv',pairs)
     for k in MODELS:

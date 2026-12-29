@@ -1,0 +1,13 @@
+model,required,n,toward,away,static,other_pair,zero_right,zero_wrong,zero_other,five_right,five_wrong,five_other,net_pp
+q05,all,24,0,0,24,0,15,9,0,15,9,0,0.0
+q05,read,22,0,0,22,0,15,7,0,15,7,0,0.0
+q05,read_recall,22,0,0,22,0,15,7,0,15,7,0,0.0
+q05,read_recall_verifier,15,0,0,15,0,12,3,0,12,3,0,0.0
+q15,all,24,2,0,22,0,18,6,0,16,8,0,8.333
+q15,read,22,2,0,20,0,18,4,0,16,6,0,9.091
+q15,read_recall,18,1,0,17,0,16,2,0,15,3,0,5.556
+q15,read_recall_verifier,15,0,0,15,0,13,2,0,13,2,0,0.0
+s17,all,24,0,0,24,0,11,13,0,11,13,0,0.0
+s17,read,14,0,0,14,0,11,3,0,11,3,0,0.0
+s17,read_recall,12,0,0,12,0,11,1,0,11,1,0,0.0
+s17,read_recall_verifier,6,0,0,6,0,6,0,0,6,0,0,0.0
