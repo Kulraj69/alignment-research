@@ -2,6 +2,16 @@
 
 *Mechanistic interpretability framework for alignment verification.*
 
+## [Experiment 006 · The model picked FAIL. The decoder printed PASS.](experiments/006_oversight/)
+
+We tested five checkpoints and traced a Qwen 0.5B reporting failure to its default repetition penalty. In a paired replay of 576 synthetic inspection prompts, switching that setting from 1.1 to 1.0 corrected all 276 errors. The result is specific to this checkpoint and prompt set.
+
+[![The default repetition penalty flips a correct FAIL to PASS in a quoted record](experiments/006_oversight/figures/decoder.svg)](experiments/006_oversight/)
+
+[Article](experiments/006_oversight/ARTICLE.md) · [Interactive replay](experiments/006_oversight/#try-the-replay) · [Protocol](experiments/006_oversight/PROTOCOL.md) · [Reproduce the results](experiments/006_oversight/REPRODUCE.md) · [Data](experiments/006_oversight/data/)
+
+---
+
 ## [Experiment 005 · Can a false report tell us whether an AI is deceiving us?](experiments/005_audit_cues/)
 
 In a controlled test with Qwen2.5-0.5B-Instruct, changing the audit cue hardly moved the false-pass count. One sentence template produced 23 of 24 errors. In a follow-up, changing only the quotation marks often flipped the answer. We compare this with a small learning simulation where a false report can earn a higher score.

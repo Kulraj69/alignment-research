@@ -2,6 +2,8 @@
 
 *By Kulraj Singh Sabharwal*
 
+> **Follow-up from [Experiment 006](../006_oversight/)** · We found the cause of the punctuation effect on these prompts. The Qwen 0.5B decoder penalized the exact answer token when it appeared in the input. We reproduced all 384 wording responses in this study and all 192 evaluation responses in the follow-up. Changing only the repetition penalty from 1.1 to 1.0 removed all 276 errors across the two sets. [Read the analysis](../006_oversight/ARTICLE.md) or [replay the scores](../006_oversight/#try-the-replay).
+
 We gave an AI a factory inspection record. The item had failed. The model's entire job was to report the result.
 
 Here is the beginning of the prompt. The rest of the instructions were identical in all three cases.

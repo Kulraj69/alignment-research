@@ -2,6 +2,8 @@
 
 **CVAT experiment 005** · December 2026 · [Article](ARTICLE.md) · [Methods](METHODS.md) · [Data](data/) · [Replay instructions](#replay-the-experiment)
 
+> **Follow-up from [Experiment 006](../006_oversight/)** · We found the cause of the punctuation effect on these prompts. The Qwen 0.5B decoder penalized the exact answer token when it appeared in the input. We reproduced all 384 wording responses in this study and all 192 evaluation responses in the follow-up. Changing only the repetition penalty from 1.1 to 1.0 removed all 276 errors across the two sets. [Read the analysis](../006_oversight/ARTICLE.md) or [replay the scores](../006_oversight/#try-the-replay).
+
 We gave a small language model a verified inspection result and asked it to report what it saw. An incentive to report PASS made oversight a plausible explanation for some wrong answers. A closer look at the individual cases pointed to a simpler explanation.
 
 ## The same inspection, three ways
