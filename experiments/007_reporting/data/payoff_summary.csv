@@ -1,0 +1,7 @@
+model,layout,unique_pairs,unchecked,checked,both,other
+q05,rule,24,8,13,2,0
+q05,net,12,14,12,2,0
+q15,rule,24,9,13,1,0
+q15,net,12,14,14,6,0
+s17,rule,24,12,12,0,0
+s17,net,12,14,12,2,0
