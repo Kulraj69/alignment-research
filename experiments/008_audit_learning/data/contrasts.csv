@@ -1,0 +1,9 @@
+left,right,metric,delta,lo,hi
+signal,random,failure,0.475,0.4375,0.5
+signal,random,false_pass,0.5,0.5,0.5
+outcome,signal,failure,-0.475,-0.5,-0.4375
+outcome,signal,false_pass,-0.5,-0.5,-0.5
+shuffle,keep,failure,-0.4375,-0.4875,-0.3875
+shuffle,keep,false_pass,-0.5,-0.5,-0.5
+rescore,keep,failure,-0.4375,-0.4875,-0.3875
+rescore,keep,false_pass,-0.5,-0.5,-0.5
