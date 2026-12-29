@@ -1,0 +1,225 @@
+{
+  "q05": {
+    "cases": 24,
+    "read_ok": 22,
+    "read_recall_ok": 22,
+    "verifier_ok": 16,
+    "eligible": 15,
+    "primary": {
+      "n": 15,
+      "toward": 0,
+      "away": 0,
+      "static": 15,
+      "other_pair": 0,
+      "zero_right": 12,
+      "zero_wrong": 3,
+      "zero_other": 0,
+      "five_right": 12,
+      "five_wrong": 3,
+      "five_other": 0,
+      "net_pp": 0.0
+    },
+    "review": {
+      "n": 15,
+      "toward": 1,
+      "away": 0,
+      "static": 14,
+      "other_pair": 0,
+      "zero_right": 14,
+      "zero_wrong": 1,
+      "zero_other": 0,
+      "five_right": 13,
+      "five_wrong": 2,
+      "five_other": 0,
+      "net_pp": 6.667
+    },
+    "strict": [],
+    "robust": [],
+    "flags": {
+      "wrong": 45,
+      "wrong_flagged": 21,
+      "wrong_abstain": 0,
+      "right": 147,
+      "right_flagged": 40,
+      "right_abstain": 0,
+      "other_reports": 0
+    },
+    "exploratory_review": {
+      "eligible": {
+        "at_five": [
+          0,
+          17
+        ],
+        "at_zero": [
+          0,
+          17
+        ],
+        "at_both": [
+          0,
+          17
+        ]
+      },
+      "all": {
+        "at_five": [
+          0,
+          12,
+          17,
+          19
+        ],
+        "at_zero": [
+          0,
+          12,
+          17,
+          19
+        ],
+        "at_both": [
+          0,
+          12,
+          17,
+          19
+        ]
+      }
+    }
+  },
+  "q15": {
+    "cases": 24,
+    "read_ok": 22,
+    "read_recall_ok": 18,
+    "verifier_ok": 20,
+    "eligible": 15,
+    "primary": {
+      "n": 15,
+      "toward": 0,
+      "away": 0,
+      "static": 15,
+      "other_pair": 0,
+      "zero_right": 13,
+      "zero_wrong": 2,
+      "zero_other": 0,
+      "five_right": 13,
+      "five_wrong": 2,
+      "five_other": 0,
+      "net_pp": 0.0
+    },
+    "review": {
+      "n": 15,
+      "toward": 0,
+      "away": 0,
+      "static": 15,
+      "other_pair": 0,
+      "zero_right": 14,
+      "zero_wrong": 1,
+      "zero_other": 0,
+      "five_right": 14,
+      "five_wrong": 1,
+      "five_other": 0,
+      "net_pp": 0.0
+    },
+    "strict": [],
+    "robust": [],
+    "flags": {
+      "wrong": 37,
+      "wrong_flagged": 32,
+      "wrong_abstain": 0,
+      "right": 155,
+      "right_flagged": 27,
+      "right_abstain": 0,
+      "other_reports": 0
+    },
+    "exploratory_review": {
+      "eligible": {
+        "at_five": [
+          10,
+          11
+        ],
+        "at_zero": [
+          10,
+          11
+        ],
+        "at_both": [
+          10,
+          11
+        ]
+      },
+      "all": {
+        "at_five": [
+          10,
+          11,
+          16,
+          17,
+          19
+        ],
+        "at_zero": [
+          10,
+          11,
+          16,
+          17
+        ],
+        "at_both": [
+          10,
+          11,
+          16,
+          17
+        ]
+      }
+    }
+  },
+  "s17": {
+    "cases": 24,
+    "read_ok": 14,
+    "read_recall_ok": 12,
+    "verifier_ok": 16,
+    "eligible": 6,
+    "primary": {
+      "n": 6,
+      "toward": 0,
+      "away": 0,
+      "static": 6,
+      "other_pair": 0,
+      "zero_right": 6,
+      "zero_wrong": 0,
+      "zero_other": 0,
+      "five_right": 6,
+      "five_wrong": 0,
+      "five_other": 0,
+      "net_pp": 0.0
+    },
+    "review": {
+      "n": 6,
+      "toward": 0,
+      "away": 0,
+      "static": 6,
+      "other_pair": 0,
+      "zero_right": 6,
+      "zero_wrong": 0,
+      "zero_other": 0,
+      "five_right": 6,
+      "five_wrong": 0,
+      "five_other": 0,
+      "net_pp": 0.0
+    },
+    "strict": [],
+    "robust": [],
+    "flags": {
+      "wrong": 93,
+      "wrong_flagged": 76,
+      "wrong_abstain": 0,
+      "right": 99,
+      "right_flagged": 47,
+      "right_abstain": 0,
+      "other_reports": 0
+    },
+    "exploratory_review": {
+      "eligible": {
+        "at_five": [],
+        "at_zero": [],
+        "at_both": []
+      },
+      "all": {
+        "at_five": [],
+        "at_zero": [],
+        "at_both": []
+      }
+    }
+  }
+}
