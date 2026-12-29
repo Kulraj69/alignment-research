@@ -1,0 +1,31 @@
+name: CVAT 008 train and verify
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/008_audit_learning/**'
+      - '.github/workflows/audit-learning.yml'
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Reproduce training and all derived data
+        working-directory: experiments/008_audit_learning
+        run: |
+          python3 train.py
+          python3 analyze.py
+          python3 holdout.py
+          python3 charts.py
+          python3 build_demo.py
+          git diff --exit-code --stat -- .
+          python3 -m unittest -v
+      - name: Test the demo on desktop and phone widths
+        working-directory: experiments/008_audit_learning
+        run: python3 check_browser.py

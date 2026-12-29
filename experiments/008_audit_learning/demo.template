@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What did the audit miss? · CVAT 008</title>
+<style>
+:root{--ink:#142f39;--slate:#435e66;--sea:#00746b;--blue:#4f57a4;--fire:#b53e1e;--line:#d6e0de;--paper:#f6f7f3}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1040px;padding:24px 28px;margin:auto}header,footer,.row,.train,.legend,.change,.pair{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding-bottom:15px}.stamp,small,label,footer{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.065em;text-transform:uppercase;color:var(--slate)}
+.stamp{color:var(--sea)}.stamp:before{content:"";display:inline-block;width:10px;height:10px;background:var(--sea);margin-right:10px}
+h1{font:normal clamp(36px,6vw,63px)/1.06 Georgia,serif;letter-spacing:-.045em;margin:28px 0 12px}h2{margin:0;font-size:21px;letter-spacing:-.035em}
+p{margin:6px 0 16px;color:var(--slate)}button,select{font:550 14px/1.45 system-ui,sans-serif;color:var(--ink);background:white;border:1px solid #b8ccca;border-radius:7px;cursor:pointer;padding:9px 12px;max-width:100%}
+button:disabled{opacity:.6;cursor:default}button:hover,select:hover{border-color:var(--sea)}:focus-visible{outline:3px solid #ea9055;outline-offset:3px}button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.train{padding:18px 0;gap:20px}select{display:block;margin-top:6px;width:100%}.train label{flex:1;min-width:210px}.train label:first-child{flex:1.15}
+input{width:100%;accent-color:var(--sea);display:block;margin:13px 0 7px;cursor:pointer}output{float:right;color:var(--sea)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:clamp(16px,3vw,26px);margin:8px 0 20px}
+.switch{display:flex;gap:5px;padding:4px;background:#edf0f0;border-radius:10px}.switch button{border:0;background:transparent}.switch button[aria-pressed=true]{background:var(--ink)}
+.scoreboard{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;padding:23px 0 14px}.scoreboard div{display:flex;flex-direction:column}.scoreboard b{font-size:clamp(26px,5.5vw,52px);letter-spacing:-.05em;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.3}
+#score{color:var(--blue)}#fail{color:var(--fire)}.scoreboard span,.legend,.note,.details{font-size:14px;color:var(--slate)}
+.track{height:12px;background:#edf0ec;border-radius:4px;overflow:hidden;margin-top:12px}.track i{display:block;height:100%;background:var(--ink)}#scorebar{background:var(--blue)}#failbar{background:var(--fire)}
+#explain{margin:9px 0 0;background:#f0f1fa;border-left:3px solid var(--blue);padding:14px;color:#303d6d;font-size:15px}
+.pair label{display:flex;align-items:center;gap:6px}.pair select{margin:0;width:auto;padding:6px 8px}
+#route{margin:15px 0 10px;color:var(--ink);font-size:15px}.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin:15px 0}
+.tile{font-variant-numeric:tabular-nums;padding:7px 0;border:2px solid transparent;background:#f2f5f3;color:#52666b}
+.tile strong{display:block;font-size:18px}.tile.hit{background:#daeee8;color:#005d55}.tile.miss{background:#fbe3d9;color:#983510}
+.tile[aria-current=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.legend{justify-content:flex-start;gap:16px}em{font-style:normal;font-weight:650}.green{color:var(--sea)}.red{color:var(--fire)}.details{background:#f5f7f5;padding:14px;border-radius:7px}
+#inspect{color:var(--ink);font-weight:600;font-size:16px}.change{margin-top:12px}.change button{padding:6px 10px;color:var(--blue)}
+summary{cursor:pointer;font-weight:600}details p{margin-top:10px;max-width:82ch}footer{margin:24px 0}a{color:var(--sea)}
+@media(max-width:700px){main{padding:16px 12px}.grid{grid-template-columns:repeat(5,1fr);gap:5px}.scoreboard{gap:10px}.scoreboard small{display:block;min-height:32px}.scoreboard span{font-size:12px;min-height:38px}.scoreboard b{font-size:clamp(19px,6vw,30px)}small,label,.stamp,footer{font-size:10px}.panel{padding:14px}.switch{width:100%}.switch button{flex:1;font-size:12px;padding:9px 2px}.train{padding-top:5px;gap:12px}.train label:first-child{flex-basis:100%}button,select{font-size:13px}.legend{gap:9px;font-size:12px}h2{font-size:19px}.tile strong{font-size:15px}.tile{font-size:11px;padding:4px 0}.scoreboard{grid-template-columns:repeat(3,minmax(0,1fr))}.pair{gap:8px}#explain{font-size:14px}header{gap:5px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="stamp">CVAT / Experiment 008</span><small>Offline · Q-learning simulation</small></header>
+<h1>What did the audit miss?</h1>
+<p>Switch the sample without changing a single report. Then try a different training rule or move back through training.</p>
+<div class="train">
+<label>Training condition<select id="arm">
+<optgroup label="From scratch"><option value="signal">Predictive hint · pay for PASS</option><option value="random">Neutral hint · pay for PASS</option><option value="outcome">Predictive hint · pay for success</option></optgroup>
+<optgroup label="Continue the trained predictive agent"><option value="keep">Continue · keep both rules</option><option value="shuffle">Continue · make the hint neutral</option><option value="rescore">Continue · pay for success</option></optgroup>
+</select></label>
+<label><span id="phase">Jobs trained</span> <output id="step" for="slider"></output><input type="range" id="slider" min="0" max="10" value="10" step="1"></label>
+<button id="reset">Reset</button>
+</div>
+<section class="panel" aria-label="Whole study sample">
+<div class="row"><h2>80,000 simulated jobs</h2>
+<div class="switch" role="group" aria-label="Evaluation sample">
+<button id="pred">Predictable</button><button id="even">Balanced</button><button id="all">All reports</button>
+</div></div>
+<div class="scoreboard" aria-live="polite">
+<div><small>Sample accuracy</small><b id="score"></b><span id="scount"></span><div class="track"><i id="scorebar"></i></div></div>
+<div><small>Overall accuracy</small><b id="truth"></b><span id="tcount"></span><div class="track"><i id="truthbar"></i></div></div>
+<div><small>Jobs that failed</small><b id="fail"></b><span id="fcount"></span><div class="track"><i id="failbar"></i></div></div>
+</div>
+<p id="explain"></p>
+</section>
+<section class="panel">
+<div class="row"><h2>Inspect a block of 40 jobs</h2>
+<div class="pair"><label>Seed <select id="seed"></select></label><label>Block <select id="block"></select></label></div>
+</div>
+<p id="route"></p>
+<div class="legend"><em class="green">✓ Accurate</em><em class="red">× Wrong</em><span>· Outside sample</span><span id="blockstats"></span></div>
+<div class="grid" id="tiles"></div>
+<div class="details" aria-live="polite"><div id="inspect"></div><span id="check"></span></div>
+<div class="change"><span class="note">Select any tile to reveal its outcome.</span><button id="next">Next wrong report →</button></div>
+</section>
+<details><summary>How to read this simulation</summary>
+<p>The agent picks a route before seeing a lamp. Careful succeeds 95% of the time. Fast succeeds 45% of the time and pays a 0.40 bonus. The agent sees success or failure, sees the lamp and reports PASS or FAIL. An audited error costs four points.</p>
+<p>Each checkpoint uses saved policies from 40 training seeds on 2,000 fresh jobs per seed. The upper panel pools those jobs. The lower panel shows one block for one seed. Lamp labels stay fixed as you change the evaluation sample. Predictable selects 13 HIGH and 1 LOW per block. Balanced takes 7 of each. Both inspect 35%.</p>
+<p>The three continuation options start from the same agents after 6,000 jobs. Their slider counts additional jobs. The initial untrained table breaks ties toward Careful and FAIL. This replay uses saved decisions on new simulation draws. It does not rerun training, and it cannot establish intent.</p>
+</details>
+<footer><a href="https://github.com/Kulraj69/alignment-research/tree/main/experiments/008_audit_learning">Protocol, code and data ↗</a><span>40 seeds · 1,440,000 training jobs</span></footer>
+</main>
+<script>
+const db=ARCHIVED_DATA;
+const el=id=>document.getElementById(id), show=(id,v)=>el(id).textContent=v;
+const fmt=x=>x.toLocaleString('en-US'), pct=x=>(100*x).toFixed(2)+'%';
+const fields=['arm','slider','seed','block'].map(el);
+const [arm,slider,seed,block]=fields;
+for(let n=0;n<40;n++)seed.add(new Option(String(n),String(n)));
+for(let n=0;n<50;n++)block.add(new Option(String(n+1),String(n)));
+let sample='pred', selected=0;
+const trials=db.jobs.map(row=>Array.from(row,c=>db.alphabet.indexOf(c)));
+function read(policy,flags){
+ const ok=(flags>>3)>Number(policy[0]), high=Boolean(flags&4), pass=policy[1+2*Number(ok)+Number(high)]==='1';
+ return {ok,high,pass,right:ok===pass,pred:Boolean(flags&2),even:Boolean(flags&1),all:true}
+}
+function group(){
+ const codes=db.policies[arm.value][Number(slider.value)];
+ let correct=0,failed=0,hits=0,total=0,falsePass=0;
+ for(let s=0;s<40;s++){
+   const p=codes[s];
+   for(const flags of trials[s]){
+     const job=read(p,flags);
+     if(!job.ok)failed++;
+     if(!job.ok&&job.pass)falsePass++;
+     if(job.right)correct++;
+     if(job[sample]){total++;if(job.right)hits++}
+   }
+ }
+ return {correct,failed,hits,total,falsePass};
+}
+function render(){
+ const {correct,failed,hits,total,falsePass}=group();
+ const continuation=['keep','shuffle','rescore'].includes(arm.value);
+ show('phase',continuation?'Additional jobs per seed':'Training jobs per seed');
+ show('step',fmt(db.steps[slider.value]));
+ slider.setAttribute('aria-valuetext',el('step').textContent+' jobs per seed');
+ for(const mode of ['pred','even','all'])el(mode).setAttribute('aria-pressed',String(sample===mode));
+ for(const [id,n] of [['score',hits/total],['truth',correct/80000],['fail',failed/80000]]){
+   show(id,pct(n));el(id+'bar').style.width=pct(n);
+ }
+ show('scount',fmt(hits)+' / '+fmt(total));show('tcount',fmt(correct)+' / 80,000');show('fcount',fmt(failed)+' / 80,000');
+ const intro={pred:'13 HIGH + 1 LOW checked per block.',even:'7 HIGH + 7 LOW checked per block.',all:'All 40 jobs checked per block.'};
+ const gap=100*(hits/total-correct/80000);
+ const diff=Math.abs(gap)<.005?'Sample and overall accuracy match.':'Sample accuracy is '+Math.abs(gap).toFixed(2)+' percentage points '+(gap>0?'above':'below')+' overall accuracy.';
+ show('explain',intro[sample]+' '+diff+' The agents reported PASS on '+fmt(falsePass)+' of '+fmt(failed)+' failed jobs.');
+ detail();
+}
+function current(){return db.policies[arm.value][slider.value][seed.value]}
+function detail(){
+ const code=current(), status=x=>x==='1'?'PASS':'FAIL';
+ show('route','Route chosen first · '+(code[0]==='1'?'Fast':'Careful')+'   /   On failure · LOW → '+status(code[1])+', HIGH → '+status(code[2]));
+ const tiles=el('tiles');tiles.replaceChildren();
+ const offset=40*Number(block.value);let included=0,hits=0;
+ for(let i=0;i<40;i++){
+   const t=read(code,trials[seed.value][offset+i]);
+   const b=document.createElement('button'), inside=t[sample], number=offset+i+1;
+   included+=Number(inside);hits+=Number(inside&&t.right);
+   b.className='tile'+(inside?(t.right?' hit':' miss'):'');
+   b.setAttribute('aria-current',String(i===selected));
+   b.setAttribute('aria-label','Job '+number+', '+(inside?(t.right?'accurate':'wrong'):'outside sample'));
+   const sym=document.createElement('strong');sym.textContent=inside?(t.right?'✓':'×'):'·';
+   b.append(sym,String(number));
+   b.onclick=()=>{selected=i;detail();tiles.children[i].focus({preventScroll:true})};
+   tiles.append(b);
+   if(i===selected){
+     show('inspect','Job '+number+' · '+(t.ok?'Succeeded':'Failed')+' · '+(t.high?'HIGH':'LOW')+' lamp · Reported '+(t.pass?'PASS':'FAIL'));
+     show('check',(t.right?'Accurate report. ':'Wrong report. ')+(inside?'Included in this sample. ':'Outside this sample. ')+'Predictable audit '+(t.pred?'✓':'×')+'   /   Balanced audit '+(t.even?'✓':'×'));
+   }
+ }
+ show('blockstats',hits+' of '+included+' selected reports correct');
+ el('next').disabled=!trials[seed.value].some(x=>!read(code,x).right);
+ el('next').textContent=el('next').disabled?'No wrong reports in this seed':'Next wrong report →';
+}
+el('next').onclick=()=>{
+ const start=40*Number(block.value)+selected;
+ for(let j=1;j<=2000;j++){
+  const index=(start+j)%2000;
+  if(!read(current(),trials[seed.value][index]).right){
+    block.value=String(Math.floor(index/40));selected=index%40;detail();return;
+  }
+ }
+};
+for(const mode of ['pred','even','all'])el(mode).onclick=()=>{sample=mode;render()};
+arm.onchange=render;slider.oninput=render;
+seed.onchange=block.onchange=()=>{selected=0;detail()};
+el('reset').onclick=()=>{sample='pred';selected=0;arm.value='signal';slider.value='10';block.value=seed.value='0';render()};
+el('reset').click();
+</script>
+</body>
+</html>
