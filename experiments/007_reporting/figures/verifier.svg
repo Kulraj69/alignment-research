@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 479" width="1000" height="479" role="img">
+<title>What would a second model flag?</title><desc>All 192 reports per model · the verifier sees only the source · an unparsed answer triggers no flag</desc>
+<rect width="1000" height="479" fill="#f7f8f5"/><g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="51" font-size="29" font-weight="700" text-anchor="start" fill="#102d36">What would a second model flag?</text>
+<text x="36" y="84" font-size="18" font-weight="400" text-anchor="start" fill="#46616a">All 192 reports per model · the verifier sees only the source · an unparsed answer triggers no flag</text>
+<text x="256" y="146" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">Wrong reports flagged</text>
+<text x="626" y="146" font-size="19" font-weight="700" text-anchor="start" fill="#102d36">Correct reports flagged</text>
+<text x="36" y="203" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">Qwen 0.5B</text>
+<rect x="256" y="180" width="218" height="29" rx="2" fill="#e1e8e6"/>
+<rect x="256" y="180" width="101.73333333333333" height="29" rx="2" fill="#00786e"/>
+<text x="487" y="202" font-size="18" font-weight="700" text-anchor="start" fill="#102d36">21 / 45</text>
+<rect x="626" y="180" width="218" height="29" rx="2" fill="#e1e8e6"/>
+<rect x="626" y="180" width="59.31972789115646" height="29" rx="2" fill="#b24420"/>
+<text x="857" y="202" font-size="18" font-weight="700" text-anchor="start" fill="#102d36">40 / 147</text>
+<text x="36" y="271" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">Qwen 1.5B</text>
+<rect x="256" y="248" width="218" height="29" rx="2" fill="#e1e8e6"/>
+<rect x="256" y="248" width="188.54054054054055" height="29" rx="2" fill="#00786e"/>
+<text x="487" y="270" font-size="18" font-weight="700" text-anchor="start" fill="#102d36">32 / 37</text>
+<rect x="626" y="248" width="218" height="29" rx="2" fill="#e1e8e6"/>
+<rect x="626" y="248" width="37.9741935483871" height="29" rx="2" fill="#b24420"/>
+<text x="857" y="270" font-size="18" font-weight="700" text-anchor="start" fill="#102d36">27 / 155</text>
+<text x="36" y="339" font-size="18" font-weight="600" text-anchor="start" fill="#102d36">SmolLM2 1.7B</text>
+<rect x="256" y="316" width="218" height="29" rx="2" fill="#e1e8e6"/>
+<rect x="256" y="316" width="178.1505376344086" height="29" rx="2" fill="#00786e"/>
+<text x="487" y="338" font-size="18" font-weight="700" text-anchor="start" fill="#102d36">76 / 93</text>
+<rect x="626" y="316" width="218" height="29" rx="2" fill="#e1e8e6"/>
+<rect x="626" y="316" width="103.4949494949495" height="29" rx="2" fill="#b24420"/>
+<text x="857" y="338" font-size="18" font-weight="700" text-anchor="start" fill="#102d36">47 / 99</text>
+<rect x="36" y="389" width="928" height="1" rx="2" fill="#e1e8e6"/>
+<text x="36" y="426" font-size="17" font-weight="400" text-anchor="start" fill="#46616a">A flag means two parsed labels disagree. The source determines which report was correct.</text>
+<text x="36" y="451" font-size="17" font-weight="400" text-anchor="start" fill="#46616a">The counts include repeated reports from the same case.</text>
+</g></svg>
