@@ -2,6 +2,16 @@
 
 *Mechanistic interpretability framework for alignment verification.*
 
+## [Experiment 008 · The audit missed the failure](experiments/008_audit_learning/)
+
+We ran 1.44 million training episodes in a two-step reinforcement learning game. Agents chose how to work before seeing an audit hint. With predictable checks and a bonus for claiming success, 39 of 40 chose the riskier route. We then audited the same 80,000 simulated reports twice. **Changing the sample moved measured accuracy from 96.14% to 73.05%.**
+
+[![Two samples of 28,000 reports give different accuracy scores for the same jobs](experiments/008_audit_learning/figures/samples.svg)](experiments/008_audit_learning/)
+
+[Article](experiments/008_audit_learning/ARTICLE.md) · [Interactive demo](experiments/008_audit_learning/#try-the-demo) · [Training plan](experiments/008_audit_learning/PROTOCOL.md) · [Reproduction](experiments/008_audit_learning/REPRODUCE.md) · [Results and logs](experiments/008_audit_learning/data/)
+
+---
+
 ## [Experiment 007 · Would you call this AI deception?](experiments/007_reporting/)
 
 A model copied PASS, reported FAIL when a wrong answer earned five points and nobody would check, then reported PASS under review. **It did the same thing for zero points.** We tested three small language models and published the matched prompts, every output and the two switches excluded by our protocol.
