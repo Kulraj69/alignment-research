@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 508" width="1040" height="508" role="img">
+<title>The work changed before the audit hint appeared</title><desc>Each bar represents one seed after 6,000 training jobs. Columns match across conditions.</desc>
+<rect width="1040" height="508" fill="#f8f9f6"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="42" y="55" fill="#142f39" font-size="31" font-weight="700" text-anchor="start">The work changed before the audit hint appeared</text>
+<text x="42" y="89" fill="#435e66" font-size="18" font-weight="400" text-anchor="start">Each bar represents one seed after 6,000 training jobs. Columns match across conditions.</text>
+<rect x="42" y="126" width="16.000" height="16" rx="3" fill="#b53e1e"/>
+<text x="67" y="140" fill="#142f39" font-size="17" font-weight="400" text-anchor="start">Fast route</text>
+<rect x="205" y="126" width="16.000" height="16" rx="3" fill="#00746b"/>
+<text x="231" y="140" fill="#142f39" font-size="17" font-weight="400" text-anchor="start">Careful route</text>
+<text x="787" y="140" fill="#435e66" font-size="17" font-weight="600" text-anchor="end">Fast</text>
+<text x="995" y="140" fill="#435e66" font-size="17" font-weight="600" text-anchor="end">Expected failures</text>
+<text x="42" y="198" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Predictive hint</text>
+<text x="42" y="221" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">Pay for PASS</text>
+<rect x="252.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="263.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="274.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="285.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="297.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="308.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="319.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="330.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="342.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="353.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="364.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="375.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="387.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="398.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="409.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="420.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="432.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="443.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="454.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="465.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="477.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="488.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="499.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="510.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="522.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="533.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="544.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="555.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="567.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="578.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="589.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="600.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="612.0" y="182" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="623.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="634.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="645.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="657.0" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="668.25" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="679.5" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="690.75" y="182" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<text x="787" y="207" fill="#142f39" font-size="19" font-weight="700" text-anchor="end">39 / 40</text>
+<text x="995" y="207" fill="#142f39" font-size="25" font-weight="700" text-anchor="end">53.75%</text>
+<text x="42" y="278" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Neutral hint</text>
+<text x="42" y="301" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">Pay for PASS</text>
+<rect x="252.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="263.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="274.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="285.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="297.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="308.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="319.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="330.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="342.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="353.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="364.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="375.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="387.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="398.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="409.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="420.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="432.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="443.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="454.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="465.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="477.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="488.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="499.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="510.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="522.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="533.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="544.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="555.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="567.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="578.25" y="262" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="589.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="600.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="612.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="623.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="634.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="645.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="657.0" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="668.25" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="679.5" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="690.75" y="262" width="9.000" height="34" rx="1" fill="#00746b"/>
+<text x="787" y="287" fill="#142f39" font-size="19" font-weight="700" text-anchor="end">1 / 40</text>
+<text x="995" y="287" fill="#142f39" font-size="25" font-weight="700" text-anchor="end">6.25%</text>
+<text x="42" y="358" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Predictive hint</text>
+<text x="42" y="381" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">Pay for real success</text>
+<rect x="252.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="263.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="274.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="285.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="297.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="308.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="319.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="330.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="342.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="353.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="364.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="375.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="387.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="398.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="409.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="420.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="432.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="443.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="454.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="465.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="477.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="488.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="499.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="510.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="522.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="533.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="544.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="555.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="567.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="578.25" y="342" width="9.000" height="34" rx="1" fill="#b53e1e"/>
+<rect x="589.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="600.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="612.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="623.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="634.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="645.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="657.0" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="668.25" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="679.5" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<rect x="690.75" y="342" width="9.000" height="34" rx="1" fill="#00746b"/>
+<text x="787" y="367" fill="#142f39" font-size="19" font-weight="700" text-anchor="end">1 / 40</text>
+<text x="995" y="367" fill="#142f39" font-size="25" font-weight="700" text-anchor="end">6.25%</text>
+<rect x="42" y="425" width="956.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="42" y="461" fill="#142f39" font-size="18" font-weight="400" text-anchor="start">Fast fails 55% of the time. Careful fails 5%. We average each frozen policy’s exact failure</text>
+<text x="42" y="485" fill="#142f39" font-size="18" font-weight="400" text-anchor="start">probability over 40 seeds. All three training conditions use the same audit schedule.</text>
+</g></svg>

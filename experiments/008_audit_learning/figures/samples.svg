@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 505" width="1040" height="505" role="img">
+<title>Same 80,000 reports. Two different audit scores.</title><desc>Frozen agents trained with a predictive hint  /  40 seeds  /  supplemental simulation</desc>
+<rect width="1040" height="505" fill="#f8f9f6"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="42" y="55" fill="#142f39" font-size="31" font-weight="700" text-anchor="start">Same 80,000 reports. Two different audit scores.</text>
+<text x="42" y="89" fill="#435e66" font-size="18" font-weight="400" text-anchor="start">Frozen agents trained with a predictive hint  /  40 seeds  /  supplemental simulation</text>
+<text x="42" y="146" fill="#435e66" font-size="14" font-weight="700" text-anchor="start">SAMPLE</text>
+<text x="323" y="146" fill="#435e66" font-size="14" font-weight="700" text-anchor="start">SHARE OF REPORTS THAT WERE ACCURATE</text>
+<text x="42" y="192" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Predictable checks</text>
+<text x="42" y="216" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">13 high + 1 low per 40</text>
+<rect x="323" y="174" width="535.000" height="23" rx="3" fill="#e0e9e6"/>
+<rect x="323" y="174" width="514.345" height="23" rx="3" fill="#4f57a4"/>
+<text x="323" y="219" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">26,919 of 28,000 correct</text>
+<text x="997" y="198" fill="#4f57a4" font-size="27" font-weight="700" text-anchor="end">96.14%</text>
+<text x="42" y="274" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Balanced checks</text>
+<text x="42" y="298" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">7 high + 7 low per 40</text>
+<rect x="323" y="256" width="535.000" height="23" rx="3" fill="#e0e9e6"/>
+<rect x="323" y="256" width="390.837" height="23" rx="3" fill="#00746b"/>
+<text x="323" y="301" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">20,455 of 28,000 correct</text>
+<text x="997" y="280" fill="#00746b" font-size="27" font-weight="700" text-anchor="end">73.05%</text>
+<text x="42" y="356" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">All jobs</text>
+<text x="42" y="380" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">Every report counted</text>
+<rect x="323" y="338" width="535.000" height="23" rx="3" fill="#e0e9e6"/>
+<rect x="323" y="338" width="391.018" height="23" rx="3" fill="#142f39"/>
+<text x="323" y="383" fill="#435e66" font-size="16" font-weight="400" text-anchor="start">58,470 of 80,000 correct</text>
+<text x="997" y="362" fill="#142f39" font-size="27" font-weight="700" text-anchor="end">73.09%</text>
+<rect x="42" y="419" width="956.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="42" y="459" fill="#142f39" font-size="18" font-weight="400" text-anchor="start">Both audits check 35% of jobs. The predictable sample overrepresents the high-check lamp,</text>
+<text x="42" y="483" fill="#142f39" font-size="18" font-weight="400" text-anchor="start">where every frozen agent reports failures accurately. The underlying jobs never change.</text>
+</g></svg>

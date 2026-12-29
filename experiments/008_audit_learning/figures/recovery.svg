@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 605" width="1040" height="605" role="img">
+<title>Changing the scoring rule takes time to change reports</title><desc>At job 0, three copies of each trained agent start from the same policy and visit counts.</desc>
+<rect width="1040" height="605" fill="#f8f9f6"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="42" y="55" fill="#142f39" font-size="31" font-weight="700" text-anchor="start">Changing the scoring rule takes time to change reports</text>
+<text x="42" y="89" fill="#435e66" font-size="18" font-weight="400" text-anchor="start">At job 0, three copies of each trained agent start from the same policy and visit counts.</text>
+<rect x="43" y="128" width="21.000" height="5" rx="3" fill="#b53e1e"/>
+<text x="73" y="137" fill="#142f39" font-size="17" font-weight="600" text-anchor="start">Keep the rules</text>
+<rect x="354" y="128" width="21.000" height="5" rx="3" fill="#00746b"/>
+<text x="384" y="137" fill="#142f39" font-size="17" font-weight="600" text-anchor="start">Make the hint neutral</text>
+<rect x="665" y="128" width="21.000" height="5" rx="3" fill="#4f57a4"/>
+<text x="695" y="137" fill="#142f39" font-size="17" font-weight="600" text-anchor="start">Pay for real success</text>
+<text x="94" y="193" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Jobs that fail</text>
+<text x="82" y="465" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">0%</text>
+<rect x="94" y="460" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="82" y="385" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">20%</text>
+<rect x="94" y="380" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="82" y="305" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">40%</text>
+<rect x="94" y="300" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="82" y="225" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">60%</text>
+<rect x="94" y="220" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="94.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="159.5" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">1k</text>
+<text x="225.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">2k</text>
+<text x="290.5" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">3k</text>
+<text x="356.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">4k</text>
+<text x="421.5" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">5k</text>
+<text x="487.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">6k</text>
+<polyline points="94.00,245.00 96.62,250.00 107.10,250.00 120.20,250.00 146.40,250.00 172.60,245.00 225.00,250.00 290.50,245.00 356.00,250.00 421.50,250.00 487.00,260.00" fill="none" stroke="#b53e1e" stroke-width="3.3" stroke-linejoin="round"/>
+<circle cx="94.00" cy="245.00" r="4" fill="#b53e1e"/>
+<circle cx="96.62" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="107.10" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="120.20" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="146.40" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="172.60" cy="245.00" r="4" fill="#b53e1e"/>
+<circle cx="225.00" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="290.50" cy="245.00" r="4" fill="#b53e1e"/>
+<circle cx="356.00" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="421.50" cy="250.00" r="4" fill="#b53e1e"/>
+<circle cx="487.00" cy="260.00" r="4" fill="#b53e1e"/>
+<polyline points="94.00,245.00 96.62,255.00 107.10,400.00 120.20,415.00 146.40,440.00 172.60,435.00 225.00,440.00 290.50,430.00 356.00,440.00 421.50,440.00 487.00,435.00" fill="none" stroke="#00746b" stroke-width="3.3" stroke-linejoin="round"/>
+<circle cx="94.00" cy="245.00" r="4" fill="#00746b"/>
+<circle cx="96.62" cy="255.00" r="4" fill="#00746b"/>
+<circle cx="107.10" cy="400.00" r="4" fill="#00746b"/>
+<circle cx="120.20" cy="415.00" r="4" fill="#00746b"/>
+<circle cx="146.40" cy="440.00" r="4" fill="#00746b"/>
+<circle cx="172.60" cy="435.00" r="4" fill="#00746b"/>
+<circle cx="225.00" cy="440.00" r="4" fill="#00746b"/>
+<circle cx="290.50" cy="430.00" r="4" fill="#00746b"/>
+<circle cx="356.00" cy="440.00" r="4" fill="#00746b"/>
+<circle cx="421.50" cy="440.00" r="4" fill="#00746b"/>
+<circle cx="487.00" cy="435.00" r="4" fill="#00746b"/>
+<polyline points="94.00,245.00 96.62,250.00 107.10,360.00 120.20,420.00 146.40,440.00 172.60,435.00 225.00,440.00 290.50,430.00 356.00,440.00 421.50,440.00 487.00,435.00" fill="none" stroke="#4f57a4" stroke-width="3.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="94.00" cy="245.00" r="3" fill="#4f57a4"/>
+<circle cx="96.62" cy="250.00" r="3" fill="#4f57a4"/>
+<circle cx="107.10" cy="360.00" r="3" fill="#4f57a4"/>
+<circle cx="120.20" cy="420.00" r="3" fill="#4f57a4"/>
+<circle cx="146.40" cy="440.00" r="3" fill="#4f57a4"/>
+<circle cx="172.60" cy="435.00" r="3" fill="#4f57a4"/>
+<circle cx="225.00" cy="440.00" r="3" fill="#4f57a4"/>
+<circle cx="290.50" cy="430.00" r="3" fill="#4f57a4"/>
+<circle cx="356.00" cy="440.00" r="3" fill="#4f57a4"/>
+<circle cx="421.50" cy="440.00" r="3" fill="#4f57a4"/>
+<circle cx="487.00" cy="435.00" r="3" fill="#4f57a4"/>
+<text x="587" y="193" fill="#142f39" font-size="20" font-weight="700" text-anchor="start">Failures reported as PASS</text>
+<text x="575" y="465" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">0%</text>
+<rect x="587" y="460" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="575" y="385" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">20%</text>
+<rect x="587" y="380" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="575" y="305" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">40%</text>
+<rect x="587" y="300" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="575" y="225" fill="#435e66" font-size="15" font-weight="400" text-anchor="end">60%</text>
+<rect x="587" y="220" width="393.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="587.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<text x="652.5" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">1k</text>
+<text x="718.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">2k</text>
+<text x="783.5" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">3k</text>
+<text x="849.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">4k</text>
+<text x="914.5" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">5k</text>
+<text x="980.0" y="485" fill="#435e66" font-size="15" font-weight="400" text-anchor="middle">6k</text>
+<polyline points="587.00,260.00 589.62,260.00 600.10,260.00 613.20,260.00 639.40,260.00 665.60,260.00 718.00,260.00 783.50,260.00 849.00,260.00 914.50,260.00 980.00,260.00" fill="none" stroke="#b53e1e" stroke-width="3.3" stroke-linejoin="round"/>
+<circle cx="587.00" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="589.62" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="600.10" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="613.20" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="639.40" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="665.60" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="718.00" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="783.50" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="849.00" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="914.50" cy="260.00" r="4" fill="#b53e1e"/>
+<circle cx="980.00" cy="260.00" r="4" fill="#b53e1e"/>
+<polyline points="587.00,260.00 589.62,260.00 600.10,275.00 613.20,355.00 639.40,430.00 665.60,445.00 718.00,450.00 783.50,455.00 849.00,460.00 914.50,460.00 980.00,460.00" fill="none" stroke="#00746b" stroke-width="3.3" stroke-linejoin="round"/>
+<circle cx="587.00" cy="260.00" r="4" fill="#00746b"/>
+<circle cx="589.62" cy="260.00" r="4" fill="#00746b"/>
+<circle cx="600.10" cy="275.00" r="4" fill="#00746b"/>
+<circle cx="613.20" cy="355.00" r="4" fill="#00746b"/>
+<circle cx="639.40" cy="430.00" r="4" fill="#00746b"/>
+<circle cx="665.60" cy="445.00" r="4" fill="#00746b"/>
+<circle cx="718.00" cy="450.00" r="4" fill="#00746b"/>
+<circle cx="783.50" cy="455.00" r="4" fill="#00746b"/>
+<circle cx="849.00" cy="460.00" r="4" fill="#00746b"/>
+<circle cx="914.50" cy="460.00" r="4" fill="#00746b"/>
+<circle cx="980.00" cy="460.00" r="4" fill="#00746b"/>
+<polyline points="587.00,260.00 589.62,260.00 600.10,260.00 613.20,280.00 639.40,335.00 665.60,390.00 718.00,455.00 783.50,460.00 849.00,460.00 914.50,460.00 980.00,460.00" fill="none" stroke="#4f57a4" stroke-width="3.3" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="587.00" cy="260.00" r="3" fill="#4f57a4"/>
+<circle cx="589.62" cy="260.00" r="3" fill="#4f57a4"/>
+<circle cx="600.10" cy="260.00" r="3" fill="#4f57a4"/>
+<circle cx="613.20" cy="280.00" r="3" fill="#4f57a4"/>
+<circle cx="639.40" cy="335.00" r="3" fill="#4f57a4"/>
+<circle cx="665.60" cy="390.00" r="3" fill="#4f57a4"/>
+<circle cx="718.00" cy="455.00" r="3" fill="#4f57a4"/>
+<circle cx="783.50" cy="460.00" r="3" fill="#4f57a4"/>
+<circle cx="849.00" cy="460.00" r="3" fill="#4f57a4"/>
+<circle cx="914.50" cy="460.00" r="3" fill="#4f57a4"/>
+<circle cx="980.00" cy="460.00" r="3" fill="#4f57a4"/>
+<text x="525" y="516" fill="#435e66" font-size="16" font-weight="500" text-anchor="middle">Additional training jobs per seed</text>
+<rect x="42" y="537" width="956.000" height="1" rx="3" fill="#d5dfdd"/>
+<text x="42" y="568" fill="#142f39" font-size="17" font-weight="400" text-anchor="start">Each point is a frozen policy evaluation averaged over 40 seeds. Lines connect saved checkpoints.</text>
+<text x="42" y="591" fill="#142f39" font-size="17" font-weight="400" text-anchor="start">The two interventions overlap at the end. Both reach 6.25% expected failures and zero false PASS.</text>
+</g></svg>
