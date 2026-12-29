@@ -1,9 +1,6 @@
 name: CVAT 007 payoff control
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [experiments/007_reporting/payoff.py]
 permissions:
   contents: read
 jobs:

@@ -1,9 +1,6 @@
 name: CVAT 007 matched reporting
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [experiments/007_reporting/collect.py]
 permissions:
   contents: read
 jobs:

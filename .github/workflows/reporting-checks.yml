@@ -1,0 +1,24 @@
+name: CVAT 007 offline replay checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/007_reporting/**'
+      - '.github/workflows/reporting-checks.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Rebuild the release and check the offline replay
+        working-directory: experiments/007_reporting
+        run: |
+          python3 -m unittest -v
+          node test_replay.js
+          python3 check_browser.py
