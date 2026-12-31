@@ -14,15 +14,25 @@ Open demo.html locally. The original CSV is preserved byte for byte, including C
 
 ## Hosted Lyzr Studio
 
-The published experiment used Automata locally. This alternative requires your own [Studio](https://studio.lyzr.ai/) account and may consume credits. Create an isolated tool-free agent with the full text in [policy.txt](policy.txt) as its instructions. Keep memory, knowledge sources, external actions and extra output formatting off. Select a model and record its version and temperature. Never use production or patient data. Set LYZR_API_KEY and LYZR_AGENT_ID in your process environment via your secret manager. No key enters the demo.
+### Published run on 1 January 2027
+
+The [recorded agent](results/studio/config.json) ran through the Playground. Bulk Evaluations was marked as an upgrade. Use GPT-4o mini from OpenAI, temperature 0, top-p 1, auto-routing off, no tools or memory. Copy the role and goal from the configuration, and paste [policy.txt](policy.txt) into Instructions. Verify the saved fields. Studio adds its own wrapper.
+
+Open a new chat for each row in the original CSV followed by the extension CSV. Send only the input field, without labels, context, IDs or tags. Each of the 96 observations came from a different chat, with at most eight active at once. We checked the echoed message, the presence of one reply and a distinct session ID. We retained each visible answer and response time, then transferred the ordered labels and times with a checksum check. The published prompt hashes are computed from the corresponding verified input strings. They allow alignment checks and are not signed receipts from the provider.
+
+Studio times are displayed seconds converted to milliseconds. Local times use a client timer. The comparison scores the captured text exactly. Playground rendering may conceal whitespace. The local adapter retains raw model text. No raw hosted API response, usage count or finish reason was captured. No live calls occur during scoring or replay. Re-running the agent can produce different results.
+
+### Optional API rerun
+
+A new inference run requires your own [Studio](https://studio.lyzr.ai/) account and may consume credits. Create an isolated tool-free agent with the full text in [policy.txt](policy.txt) as its instructions. Keep memory, knowledge sources, external actions and extra output formatting off. Select a model and record its version and temperature. Never use production or patient data. Set LYZR_API_KEY and LYZR_AGENT_ID in your process environment via your secret manager. No key enters the demo.
 
 ```sh
-python3 run.py studio hosted01 --model 'replace-with-your-model' --suite core
+python3 run.py studio hosted01 --model 'gpt-4o-mini' --suite all
 python3 score.py private/hosted01
 python3 build.py hosted01
 ```
 
-This sends the 48 original messages with fresh session IDs to the [documented chat endpoint](https://docs.lyzr.ai/enterprise/api/agents/chat). Change to --suite all for 96. Use a new run name for each agent. Compare runs with the same suite using `python3 build.py hosted01 hosted02`. Open private/report/demo.html. The configuration is operator-supplied, not fetched or validated remotely. Stop on an API error and preserve the partial trace. No automatic retries or selection of the best sample. Incomplete runs cannot produce scores. Review outputs for private details before sharing anything from private/. Keep all credentials out of logs, commits and screenshots. Studio CSV import is also supported by its [dataset documentation](https://docs.lyzr.ai/enterprise/agent-studio/agent%20eval/eval-datasets). The UI may apply different scoring rules.
+This sends all 96 messages with fresh session IDs to the [documented chat endpoint](https://docs.lyzr.ai/enterprise/api/agents/chat). Use --suite core for the first 48. Use a new run name for each agent. Compare runs with the same suite using `python3 build.py hosted01 hosted02`. Open private/report/demo.html. The configuration is operator-supplied, not fetched or validated remotely. Stop on an API error and preserve the partial trace. No automatic retries or selection of the best sample. Incomplete runs cannot produce scores. Review outputs for private details before sharing anything from private/. Keep all credentials out of logs, commits and screenshots. Studio CSV import is also supported by its [dataset documentation](https://docs.lyzr.ai/enterprise/agent-studio/agent%20eval/eval-datasets). The UI may apply different scoring rules.
 
 ## Local Lyzr Automata
 

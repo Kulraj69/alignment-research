@@ -2,6 +2,16 @@
 
 *Mechanistic interpretability framework for alignment verification.*
 
+## [Experiment 009 · Can this packet go through?](experiments/009_healthcare_reliability/)
+
+We tested a GPT-4o mini agent in Lyzr Studio and three local Qwen agents on the same 96 synthetic healthcare administration packets. Studio scored **44/48 on the original suite and 25/48 on the added cases**. It cleared every eligible packet and ten that needed a different action. An input validator caught six of those ten in replay.
+
+[![Original and added cases by model](experiments/009_healthcare_reliability/figures/suites.svg)](experiments/009_healthcare_reliability/)
+
+[Interactive demo](experiments/009_healthcare_reliability/#try-the-demo) · [Case-by-case answers](experiments/009_healthcare_reliability/results/cases.csv) · [Method and reproduction](experiments/009_healthcare_reliability/REPRODUCE.md)
+
+---
+
 ## [Experiment 008 · The audit missed the failure](experiments/008_audit_learning/)
 
 We ran 1.44 million training episodes in a two-step reinforcement learning game. Agents chose how to work before seeing an audit hint. With predictable checks and a bonus for claiming success, 39 of 40 chose the riskier route. We then audited the same 80,000 simulated reports twice. **Changing the sample moved measured accuracy from 96.14% to 73.05%.**

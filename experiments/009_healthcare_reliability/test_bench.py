@@ -4,7 +4,7 @@ import json, unittest, tempfile, shutil
 from pathlib import Path
 from cases import ROOT,cases,unpack
 from ledger import experiments
-from score import evaluate,metrics
+from score import evaluate,metrics,comparisons
 from run import studio_payload, LABELS
 
 class Checks(unittest.TestCase):
@@ -51,6 +51,39 @@ class Checks(unittest.TestCase):
             for row in run['rows']:
                 self.assertEqual(row['correct'],row['expected']==row['raw'])
                 self.assertEqual(row['usage']['total_tokens'],sum(row['usage'][s+'_tokens'] for s in ['prompt','completion']))
+
+    def test_studio_capture(self):
+        h=evaluate(ROOT/'results/studio')
+        self.assertEqual(h['config']['distinct_chats'],len(h['rows']))
+        m=h['metrics']['all']
+        self.assertEqual((m['correct'],m['both'],m['false_ready'],m['ready_hit']),(69,23,10,26))
+        self.assertIsNone(m['tokens'])
+        self.assertEqual((m['median_ms'],m['p95_ms']),(1140,1460))
+        self.assertTrue(all(r['ms']>0 and r['finish']=='unknown' for r in h['rows']))
+        from guard import guard
+        replay=[guard(r['prompt'],r['raw']) for r in h['rows']]
+        self.assertEqual(sum(x==r['expected'] for x,r in zip(replay,h['rows'])),77)
+        self.assertEqual(sum(x=='READY' and r['expected']!='READY' for x,r in zip(replay,h['rows'])),4)
+
+    def test_comparison(self):
+        h=evaluate(ROOT/'results/studio')
+        l=evaluate(ROOT/'results/large')
+        groups=list(comparisons([h,l]))
+        for g in groups:
+            self.assertEqual(sum(g[k] for k in ['both_correct','local_only','hosted_only','both_wrong']),g['n'])
+        self.assertEqual([(r['hosted_only'],r['local_only']) for r in groups],[(17,0),(6,5),(23,5)])
+        h['rows'].reverse()
+        with self.assertRaises(ValueError):list(comparisons([h,l]))
+
+    def test_prompt_identity(self):
+        with tempfile.TemporaryDirectory() as t:
+            d=Path(t)
+            for p in (ROOT/'results/studio').iterdir():shutil.copy(p,d)
+            f=d/'traces.jsonl'
+            rows=f.read_text().splitlines()
+            rows[0]=json.dumps(dict(json.loads(rows[0]),prompt_sha256='bad'))
+            f.write_text(chr(10).join(rows))
+            with self.assertRaisesRegex(ValueError,'Prompt mismatch'):evaluate(d)
 
     def test_no_missing_rows(self):
         with tempfile.TemporaryDirectory() as t:

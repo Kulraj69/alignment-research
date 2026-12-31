@@ -22,5 +22,13 @@
     "before_false": 13,
     "after_false": 7,
     "after_correct": 59
+  },
+  {
+    "model": "Lyzr Studio \u00b7 GPT-4o mini",
+    "n": 96,
+    "malformed": 8,
+    "before_false": 10,
+    "after_false": 4,
+    "after_correct": 77
   }
 ]

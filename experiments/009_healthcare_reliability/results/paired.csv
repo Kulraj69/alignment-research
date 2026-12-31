@@ -1,0 +1,10 @@
+hosted,local,suite,n,both_correct,hosted_only,local_only,both_wrong
+studio,small,core,48,6,38,0,4
+studio,small,extension,48,5,20,4,19
+studio,small,all,96,11,58,4,23
+studio,medium,core,48,24,20,0,4
+studio,medium,extension,48,20,5,2,21
+studio,medium,all,96,44,25,2,25
+studio,large,core,48,27,17,0,4
+studio,large,extension,48,19,6,5,18
+studio,large,all,96,46,23,5,22

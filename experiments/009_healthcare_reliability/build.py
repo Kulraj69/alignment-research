@@ -19,7 +19,7 @@ def chart(file,title,subtitle,series,foot):
             label(30,y,name,14)
             svg.append(f'<rect x="225" y="{y-13}" width="422" height="15" rx="3" fill="#dce5e2"/>')
             svg.append(f'<rect x="225" y="{y-13}" width="{422*value/total:.2f}" height="15" rx="3" fill="{color}"/>')
-            label(663,y,f'{value}/{total}   {100*value/total:.1f}%',14,weight=700)
+            label(663,y,f'{value}/{total}   {(2000*value+total)//(2*total)/10:.1f}%',14,weight=700)
             y+=27
         y+=16
     label(30,y,foot,13,'#46616b')
@@ -64,6 +64,15 @@ def publish(paths,dest):
     chart(fig/'routing.svg','Can the agent distinguish when to proceed?',
         'Blue measures routing. Higher green and lower orange are better.',series,
         'Synthetic packets  /  '+', '.join(sorted({r['config']['mode'] for r in runs}))+'  /  One call per row. Repeated prompts are included.')
+    groups=[]
+    for suite,title in [('core','Original cases'),('extension','Added failure scenarios')]:
+        if suite in runs[0]['metrics']:
+            groups.append((title,[(r['config']['model'].replace('-Instruct',''),
+                 r['metrics'][suite]['correct'],r['metrics'][suite]['n'],
+                 teal if r['config']['mode']=='studio' else navy) for r in runs]))
+    chart(fig/'suites.svg','Which cases separate the runs?',
+          'Exact labels by suite  /  Teal shows Studio. Blue shows local Automata runs.',groups,
+          'Same packets and policy  /  Different models and prompt wrappers  /  Repeated prompts included')
     outcomes=[]
     for mode,title in [('blind','Blind retry'),('key','Stable key'),('guard','Stable key + recheck')]:
         group=[x for x in data['actions'] if x['mode']==mode]
@@ -76,4 +85,4 @@ if __name__=='__main__':
     if sys.argv[1:]:
         publish([ROOT/'private'/n for n in sys.argv[1:]], ROOT/'private'/'report')
     else:
-        publish([ROOT/'results'/n for n in ('small','medium','large')], ROOT)
+        publish([ROOT/'results'/n for n in ('small','medium','large','studio')], ROOT)
