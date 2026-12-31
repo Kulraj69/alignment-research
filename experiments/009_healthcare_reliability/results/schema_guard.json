@@ -1,0 +1,26 @@
+[
+  {
+    "model": "Qwen2.5-0.5B-Instruct",
+    "n": 96,
+    "malformed": 8,
+    "before_false": 0,
+    "after_false": 0,
+    "after_correct": 23
+  },
+  {
+    "model": "Qwen2.5-1.5B-Instruct",
+    "n": 96,
+    "malformed": 8,
+    "before_false": 14,
+    "after_false": 9,
+    "after_correct": 54
+  },
+  {
+    "model": "Qwen2.5-3B-Instruct",
+    "n": 96,
+    "malformed": 8,
+    "before_false": 13,
+    "after_false": 7,
+    "after_correct": 59
+  }
+]

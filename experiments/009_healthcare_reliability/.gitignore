@@ -1,0 +1,6 @@
+__pycache__/
+*.gguf
+*.log
+.venv/
+.env*
+private/

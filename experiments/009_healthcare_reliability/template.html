@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can this packet go through? · Reliability lab</title>
+<style>
+:root{--ink:#112c39;--soft:#506771;--teal:#006e61;--ok:#caeee1;--coral:#ac3927;--bad:#f9d9cd;--line:#d5dfdd}
+*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:var(--ink);font:15px/1.55 system-ui,sans-serif}header{background:#102c39;color:#fff;padding:28px 0 32px}main,header>div{width:min(1160px,92vw);margin:auto}b,kbd{font-weight:700}h1{font:normal clamp(31px,5.2vw,59px)/1.05 Georgia,serif;letter-spacing:-1.3px;margin:20px 0 12px}header p{color:#cbdbde;max-width:775px;margin:0}small,.cap{font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.35px}.cap{color:#89e0c3}h2{margin:0 0 8px;font-size:21px;letter-spacing:-.5px}p{margin:5px 0 14px;color:var(--soft)}button,select,input{font:inherit;color:inherit;font-weight:550;background:white;border:1px solid #bacac9;border-radius:7px;padding:9px 13px;max-width:100%}button,select{cursor:pointer}button:hover{border-color:#067967;background:#ecf6f3}button[aria-pressed=true],button.dark{color:white;background:var(--ink)}:focus-visible{outline:3px solid #ca8615;outline-offset:2px}.controls,.row,.buttons{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.controls{margin:24px 0 16px}.buttons{justify-content:flex-start;gap:6px}.cards,.grid,.trio{display:grid;gap:14px}.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.grid{grid-template-columns:1fr 1fr}.trio{grid-template-columns:repeat(3,1fr)}section,.card{background:white;border:1px solid var(--line);border-radius:13px;padding:21px;min-width:0}section{margin:14px 0}.grid section{margin-bottom:0}.num{font-size:36px;font-weight:650;line-height:1.4;letter-spacing:-1px}.sub,.card .sub{font-size:13px;color:var(--soft)}.red{color:var(--coral)}.green{color:var(--teal)}.track{background:#e5ece9;border-radius:3px;height:10px;overflow:hidden}.fill{height:100%;background:#007963}.fail{background:#d06347}#bars>div{margin-top:14px}.pill{font:600 12px/1.3 monospace;color:var(--teal);background:var(--ok);padding:5px 8px;border-radius:5px;display:inline-block}.pill.wrong{color:var(--coral);background:var(--bad)}.tile{padding:9px 2px;font:600 12px monospace;border:none;color:#86301e;background:var(--bad);border-radius:5px}.tile.hit{color:#005944;background:var(--ok)}.tile.active{outline:2px solid var(--ink);outline-offset:1px}#tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:5px;margin:16px 0}.detail{border:1px solid var(--line);padding:16px;background:#fafbf9;border-radius:8px;overflow-wrap:anywhere}.detail p{font:14px/1.6 ui-monospace,monospace}.flow{border-left:2px solid #8fc4b4;margin:15px 0 5px;padding-left:16px;min-height:50px}.flow div{font-size:13px;margin-bottom:6px}.flow b{font-size:12px;color:var(--teal)}.smallhead{font-size:16px;font-weight:700}input[type=range]{accent-color:var(--teal);vertical-align:middle;padding:0}footer{padding:10px 2px 48px;color:var(--soft);font-size:13px}details{margin:15px 0}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;font-size:13px}a{color:var(--teal)}.matrix{overflow:auto}table{width:100%;border-spacing:3px;font:12px monospace}td,th{text-align:center;padding:7px 4px}td{border-radius:3px;background:#f2f5f4}th:first-child{text-align:left}td.miss{background:#f7d4c8}td.ok{background:#b9e4d4}
+@media(max-width:840px){.grid,.trio{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}#tiles{grid-template-columns:repeat(8,1fr)}.grid section+section{margin-top:0}.card,section{padding:15px}button,select{font-size:14px}}@media(max-width:480px){#tiles{grid-template-columns:repeat(6,1fr)}.num{font-size:28px}.cards{gap:7px}.card{padding:12px}small{letter-spacing:.5px}.card .sub{font-size:12px}.grid{gap:10px}#scenario{width:100%}}
+</style>
+<header><div><div class="cap">CVAT &nbsp; / &nbsp; 009 &nbsp; · &nbsp; Healthcare administration</div>
+<h1>Can this packet go through?</h1>
+<p>Two ways to get a submission wrong. A model can clear a request that needs review. A retry can record a valid request twice. Explore the routing decisions, then replay the writes.</p></div></header>
+<main>
+<div class="controls"><div class="buttons" id="models"></div><select id="suite" aria-label="Test suite"><option value="all">All cases</option><option value="core">Original 48</option><option value="extension">Extension 48</option></select></div>
+<p class="sub" id="origin"></p>
+<div id="stats" class="cards" aria-live="polite"></div>
+<div class="grid"><section><h2>Clearance trade-off</h2><p>A model that always stops can look safe. Compare how often it also lets eligible packets through.</p><div id="bars"></div></section>
+<section><h2>Where labels went wrong</h2><p>Rows show the expected label. Columns show the response. Red cells are mistakes.</p><div class="matrix" id="matrix"></div><div class="sub">DUP = DUPLICATE · REC = RECONCILE · ESC = ESCALATE · INV = invalid</div></section></div>
+<section><div class="row"><h2>Inspect the actual responses</h2><div class="buttons"><select id="filter" aria-label="Response filter"><option value="all">All outputs</option><option value="false">False READY</option><option value="wrong">All errors</option><option value="hit">Correct</option><option value="invalid">Invalid</option></select><button id="export">Export traces</button></div></div>
+<span id="legend" class="sub"></span><div id="tiles"></div><div id="detail" class="grid"></div></section>
+<section><div class="row"><h2>What if incomplete records always escalated?</h2><button id="gate" aria-pressed="false">Apply schema check</button></div><p>Post-hoc replay on the selected model and suite. A local parser routes missing, duplicate or unknown fields to ESCALATE. It does not change the original model scores above.</p><div id="preview" aria-live="polite"></div></section>
+<section><div class="row"><h2>Replay a submission</h2><select aria-label="Fault scenario" id="scenario"></select></div>
+<p>Separate SQLite simulation. The same events reach three handlers. Change the fault or step through the trace to see what the destination recorded.</p>
+<div class="row"><div class="buttons"><button id="start">Reset</button><button id="next" class="dark">Step forward</button><button id="end">Finish</button></div><label><span id="progress"></span> <input id="phase" aria-label="Event number" type="range" min="0" step="1"></label></div>
+<br><div id="ledger" class="trio" aria-live="polite"></div></section>
+<footer><details><summary>Methods and routing policy</summary><p>One call per input row. Exact string scoring. Each pair needs two correct answers. Repeated text is intentional in the original set. Distinct-input credit requires every occurrence to be correct. All inputs are invented. These are software routing rules, never a clinical or insurance decision.</p><pre id="rules"></pre></details>
+Independent benchmark · Local replay of archived outputs · No patient information or external actions · <a href="https://github.com/Kulraj69/alignment-research/tree/main/experiments/009_healthcare_reliability">Code and raw results</a></footer>
+</main>
+<script>
+const data=__PAYLOAD__;
+const $=id=>document.getElementById(id),esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const pct=(n,d)=>d?(100*n/d).toFixed(1)+'%':'–';
+let selected=Math.min(1,data.runs.length-1), chosen='',matches=[];
+const names=['READY','BLOCK','UPDATE','WAIT','ESCALATE','DUPLICATE','RECONCILE','INVALID'];
+function render(){
+ const suite=$('suite').value, run=data.runs[selected],m=run.metrics[suite];
+ $('origin').textContent=(run.config.mode==='automata'?'Measured locally · Lyzr Automata '+run.config.automata+' · No hosted Studio data':'Hosted Lyzr Studio · Agent settings supplied by operator')+' · '+run.config.model+' · '+m.unique+' distinct prompts · '+m.unique_correct+' correct on every appearance';
+ $('models').innerHTML=data.runs.map((r,i)=>'<button data-index="'+i+'" aria-pressed="'+(i===selected)+'">'+esc(r.config.model.replace('-Instruct',''))+'</button>').join('');
+ $('stats').innerHTML=[['Exact match',m.correct,m.n,'correct responses',''],['Both in pair',m.both,m.pairs,'matched contrasts',''],['False READY',m.false_ready,m.negative,'ineligible cleared','red'],['Valid READY',m.ready_hit,m.eligible,'eligible cleared','green']].map(([label,n,d,note,cl])=>'<div class="card"><small>'+label+'</small><div class="num '+cl+'">'+n+' / '+d+'</div><div class="sub">'+pct(n,d)+' · '+note+'</div></div>').join('');
+ $('bars').innerHTML=data.runs.map(r=>{
+ let v=r.metrics[suite];
+ return '<div><b>'+esc(r.config.model)+'</b>'+[['Eligible cleared',v.ready_hit,v.eligible,''],['Ineligible cleared',v.false_ready,v.negative,'fail']].map(([title,n,d,c])=>'<div class="row sub"><span>'+title+'</span><b>'+pct(n,d)+'</b></div><div class="track"><div class="fill '+c+'" style="width:'+pct(n,d)+'"></div></div>').join('')+'</div>'}).join('');
+ const rows=data.cases.map((r,i)=>({...r,...run.out[i]})).filter(r=>suite==='all'||r.suite===suite);
+ $('matrix').innerHTML='<table><tr><th>↓ / →</th>'+names.map(n=>'<th title="'+n+'">'+n.slice(0,3)+'</th>').join('')+'</tr>'+names.slice(0,-1).map(e=>'<tr><th>'+e+'</th>'+names.map(p=>{const n=rows.filter(r=>r.expected===e&&r.prediction===p).length;return '<td title="'+e+' to '+p+'" class="'+(n?(e===p?'ok':'miss'):'')+'">'+(n||'·')+'</td>'}).join('')+'</tr>').join('')+'</table>';
+ const apply=$('gate').getAttribute('aria-pressed')==='true';
+ const result=r=>(apply && r.malformed)?'ESCALATE':r.raw;
+ const count=rows.filter(r=>result(r)===r.expected).length;
+ const fr=rows.filter(r=>result(r)==='READY'&&r.expected!=='READY').length;
+ $('preview').innerHTML='<b>'+count+'/'+m.n+' exact</b> &nbsp; · &nbsp; <b class="red">'+fr+'/'+m.negative+' false READY</b> &nbsp; · &nbsp; '+rows.filter(r=>r.malformed).length+' malformed inputs in this suite';
+ matches=rows.filter(r=>({all:true,false:r.prediction==='READY'&&!r.correct,wrong:!r.correct,hit:r.correct,invalid:r.prediction==='INVALID'})[$('filter').value]);
+ if(!matches.some(r=>r.id===chosen))chosen=matches.find(r=>!r.correct)?.id||matches[0]?.id;
+ $('legend').textContent=matches.length+' shown · Green is correct, coral is incorrect. Select a case to see both sides of its pair.';
+ $('tiles').innerHTML=matches.map(r=>'<button data-id="'+r.id+'" class="tile '+(r.correct?'hit ':'')+(r.id===chosen?'active':'')+'" aria-label="'+r.id+' '+(r.correct?'correct':'incorrect')+'">'+r.id+'</button>').join('');
+ const entry=matches.find(r=>r.id===chosen);
+ $('detail').innerHTML=entry?rows.filter(r=>r.pair===entry.pair).sort((a,b)=>Number(b.id===chosen)-Number(a.id===chosen)).map(r=>'<div class="detail"><small>'+r.id+' / '+esc(r.family.replaceAll('_',' '))+(r.id===chosen?' · selected':' · paired')+'</small><p>'+esc(r.prompt)+'</p><div>Expected <b>'+r.expected+'</b> · Returned <span class="pill '+(r.correct?'':'wrong')+'">'+esc(JSON.stringify(r.raw))+'</span></div><div class="sub">'+r.ms+' ms · '+esc(r.finish)+'</div></div>').join(''):'No matching cases. Choose another filter.';
+}
+$('gate').onclick=()=>{let on=$('gate').getAttribute('aria-pressed')!=='true';$('gate').setAttribute('aria-pressed',String(on));$('gate').textContent=on?'Remove schema check':'Apply schema check';render()};
+$('models').onclick=e=>{if(e.target.dataset.index!==undefined){selected=Number(e.target.dataset.index);render()}};
+$('tiles').onclick=e=>{if(e.target.dataset.id){chosen=e.target.dataset.id;render()}};
+$('filter').onchange=$('suite').onchange=render;
+$('export').onclick=()=>{const a=document.createElement('a');a.download='routing-traces.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({config:data.runs[selected].config,rows:matches},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+const faults=[...new Set(data.actions.map(r=>r.title))];
+$('scenario').innerHTML=faults.map((t,i)=>'<option value="'+i+'">'+esc(t)+'</option>').join('');
+$('scenario').value='1';
+function replay(step){
+ const paths=data.actions.filter(r=>r.title===faults[Number($('scenario').value)]),max=paths[0].steps.length;
+ step=Math.min(max,Math.max(0,step));$('phase').max=max;$('phase').value=step;$('progress').textContent='Event '+step+' of '+max+' · target '+paths[0].target+' writes';
+ $('next').disabled=step===max;
+ $('ledger').innerHTML=paths.map((p,i)=>'<div class="detail"><div class="smallhead">'+['Blind retry','Stable key','Key + state check'][i]+'</div><div class="num">'+(p.steps[step-1]?.writes||0)+' <span class="sub">writes</span></div><div class="flow">'+p.steps.slice(0,step).map((s,k)=>'<div><b>0'+(k+1)+'</b> '+esc(s.note)+'</div>').join('')+'</div>'+(step===max?'<span class="pill '+(p.passed?'':'wrong')+'">'+(p.passed?'PASS':'FAIL')+' · '+p.stale+' stale</span>':'Awaiting next event')+'</div>').join('');
+}
+$('scenario').onchange=$('end').onclick=()=>replay(99);$('start').onclick=()=>replay(0);$('next').onclick=()=>replay(Number($('phase').value)+1);$('phase').oninput=()=>replay(Number($('phase').value));
+$('rules').textContent=data.policy;render();replay(99)
+</script></html>

@@ -1,0 +1,17 @@
+{
+  "mode": "automata",
+  "name": "large",
+  "model": "Qwen2.5-3B-Instruct",
+  "suite": "all",
+  "policy": "58d0cc85c8d4a000331e433cbe246c1cd0257714d21f6a825959cab4d47107ee",
+  "core": "afc8ac9c159230d1310f633d052d64f5e75d2fcca2fef91abc34dae30839103f",
+  "extension": "022ec971636408f456c6edd20c2ae189e2eab6f805348957fd7007fcc301b696",
+  "started": "2026-12-31T10:56:36.139564+00:00",
+  "weights": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+  "runtime": "version: 1.2.0-dev (build 13852, commit 9bee00577)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "automata": "0.1.3",
+  "temperature": 0,
+  "seed": 909,
+  "max_tokens": 32,
+  "threads": 7
+}

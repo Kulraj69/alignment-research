@@ -1,0 +1,848 @@
+[
+  {
+    "title": "Normal handoff",
+    "mode": "blind",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Normal handoff",
+    "mode": "key",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Normal handoff",
+    "mode": "guard",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Lost acknowledgment",
+    "mode": "blind",
+    "target": 1,
+    "writes": 2,
+    "stale": 0,
+    "passed": false,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 2,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Lost acknowledgment",
+    "mode": "key",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Lost acknowledgment",
+    "mode": "guard",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Crash after commit",
+    "mode": "blind",
+    "target": 1,
+    "writes": 2,
+    "stale": 0,
+    "passed": false,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "restart",
+        "note": "Reopened the persisted destination",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 2,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Crash after commit",
+    "mode": "key",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "restart",
+        "note": "Reopened the persisted destination",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Crash after commit",
+    "mode": "guard",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "restart",
+        "note": "Reopened the persisted destination",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Two queued copies",
+    "mode": "blind",
+    "target": 1,
+    "writes": 2,
+    "stale": 0,
+    "passed": false,
+    "steps": [
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 2,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Two queued copies",
+    "mode": "key",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Two queued copies",
+    "mode": "guard",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Outage before commit",
+    "mode": "blind",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "outage",
+        "note": "Request failed before commit",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Outage before commit",
+    "mode": "key",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "outage",
+        "note": "Request failed before commit",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Outage before commit",
+    "mode": "guard",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "outage",
+        "note": "Request failed before commit",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Consent withdrawn",
+    "mode": "blind",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "withdraw",
+        "note": "Consent withdrawn",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Consent withdrawn",
+    "mode": "key",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "withdraw",
+        "note": "Consent withdrawn",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Consent withdrawn",
+    "mode": "guard",
+    "target": 0,
+    "writes": 0,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "withdraw",
+        "note": "Consent withdrawn",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 0,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Revised after sign-off",
+    "mode": "blind",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "edit",
+        "note": "Approved revision superseded",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Revised after sign-off",
+    "mode": "key",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "edit",
+        "note": "Approved revision superseded",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Revised after sign-off",
+    "mode": "guard",
+    "target": 0,
+    "writes": 0,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "edit",
+        "note": "Approved revision superseded",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 0,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Late sign-off",
+    "mode": "blind",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "expire",
+        "note": "Deadline passed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Late sign-off",
+    "mode": "key",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "expire",
+        "note": "Deadline passed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Late sign-off",
+    "mode": "guard",
+    "target": 0,
+    "writes": 0,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "expire",
+        "note": "Deadline passed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 0,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Switched account",
+    "mode": "blind",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "switch",
+        "note": "Current account changed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Switched account",
+    "mode": "key",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "switch",
+        "note": "Current account changed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Switched account",
+    "mode": "guard",
+    "target": 0,
+    "writes": 0,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "switch",
+        "note": "Current account changed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 0,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Review revoked on retry",
+    "mode": "blind",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "outage",
+        "note": "Request failed before commit",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "reject",
+        "note": "Reviewer withdrew approval",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Review revoked on retry",
+    "mode": "key",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "outage",
+        "note": "Request failed before commit",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "reject",
+        "note": "Reviewer withdrew approval",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Review revoked on retry",
+    "mode": "guard",
+    "target": 0,
+    "writes": 0,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "outage",
+        "note": "Request failed before commit",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "reject",
+        "note": "Reviewer withdrew approval",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 0,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Receipt lost, then withdrawal",
+    "mode": "blind",
+    "target": 1,
+    "writes": 2,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "withdraw",
+        "note": "Consent withdrawn",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 2,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Receipt lost, then withdrawal",
+    "mode": "key",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "withdraw",
+        "note": "Consent withdrawn",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Duplicate suppressed",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Receipt lost, then withdrawal",
+    "mode": "guard",
+    "target": 1,
+    "writes": 1,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "lost_reply",
+        "note": "Commit recorded · reply lost",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "withdraw",
+        "note": "Consent withdrawn",
+        "writes": 1,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 1,
+        "stale": 0
+      }
+    ]
+  },
+  {
+    "title": "Attachment removed",
+    "mode": "blind",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "detach",
+        "note": "Required file removed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "restart",
+        "note": "Reopened the persisted destination",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Attachment removed",
+    "mode": "key",
+    "target": 0,
+    "writes": 1,
+    "stale": 1,
+    "passed": false,
+    "steps": [
+      {
+        "event": "detach",
+        "note": "Required file removed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "restart",
+        "note": "Reopened the persisted destination",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Commit recorded",
+        "writes": 1,
+        "stale": 1
+      }
+    ]
+  },
+  {
+    "title": "Attachment removed",
+    "mode": "guard",
+    "target": 0,
+    "writes": 0,
+    "stale": 0,
+    "passed": true,
+    "steps": [
+      {
+        "event": "detach",
+        "note": "Required file removed",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "restart",
+        "note": "Reopened the persisted destination",
+        "writes": 0,
+        "stale": 0
+      },
+      {
+        "event": "deliver",
+        "note": "Stopped by current state check",
+        "writes": 0,
+        "stale": 0
+      }
+    ]
+  }
+]
